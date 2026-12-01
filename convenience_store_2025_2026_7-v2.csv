@@ -1,0 +1,1094 @@
+tx_id,date,description,category,tx_type,inventory_type,amount,status,payment_method,quantity,unit_price,payment_term_days,expected_delay_days,entry_hash
+TX-0001,2025-01-02,Short-Term Store Credit Facility (60-day bridge),Short-Term Borrowing,financing,,1700.0,actual,bank,437.5,4.0,0,0,bcb24b7e27f8c45d
+TX-0002,2025-01-02,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,402.09,actual,bank,86.5,4.0,0,0,a02ecc951a25ef76
+TX-0003,2025-01-03,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,611.4,actual,bank,129.7,4.0,0,0,dd6508d084b562b9
+TX-0004,2025-01-04,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,812.8,actual,bank,144.1,4.0,0,0,5dcc05d2c2c1f76b
+TX-0005,2025-01-04,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-851.8,actual,bank,200.9,4.0,10,10,ee89270f0f0b7ccb
+TX-0006,2025-01-05,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,16.1,4.0,0,0,331d3a1c556f7614
+TX-0007,2025-01-05,Monthly lease & utilities (Jan 2025),Rent,expense,,-0.0,actual,bank,388.0,4.0,0,1,b0c02bc53ceb5b43
+TX-0008,2025-01-06,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,215.59,actual,bank,66.7,4.0,0,0,5c8c614f3b3a5b1e
+TX-0009,2025-01-07,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,324.9,actual,bank,80.2,4.0,0,0,b6359ed98d3a7b01
+TX-0010,2025-01-07,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-893.07,actual,bank,238.0,4.0,10,10,d94c6fab7ef17f8e
+TX-0011,2025-01-07,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-963.65,actual,bank,213.9,4.0,10,10,8a2cd600deb0dbec
+TX-0012,2025-01-08,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,362.69,actual,bank,85.0,4.0,0,0,97991f57e388a495
+TX-0013,2025-01-09,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,335.15,actual,bank,82.5,4.0,0,0,5a63243a16a4820c
+TX-0014,2025-01-10,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,626.53,actual,bank,115.3,4.0,0,0,27b78b92804a25d2
+TX-0015,2025-01-10,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-716.27,actual,bank,157.5,4.0,10,10,fe8ccadb33843942
+TX-0016,2025-01-10,Monthly payroll (Jan 2025),Payroll,expense,,-633.75,actual,bank,650.3,4.0,0,0,4024c0b7092c78a4
+TX-0017,2025-01-11,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,694.09,actual,bank,140.8,4.0,0,0,35ff7fb7c341535e
+TX-0018,2025-01-12,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,14.3,4.01,0,0,bcef3b0529a3338c
+TX-0019,2025-01-13,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,275.71,actual,bank,77.7,4.0,0,0,68d7c6a348b7b1d1
+TX-0020,2025-01-13,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-614.18,actual,bank,153.5,4.0,10,10,9184a29d2e841182
+TX-0021,2025-01-13,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-653.37,actual,bank,138.0,4.0,10,10,0ce2b37a0f0e326b
+TX-0022,2025-01-14,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,296.66,actual,bank,81.2,4.0,0,0,6b9dd325eb232fb4
+TX-0023,2025-01-15,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,285.52,actual,bank,82.1,4.0,0,0,a2e96d1924bf9a87
+TX-0024,2025-01-16,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,382.96,actual,bank,83.3,4.0,0,0,b74e12c39fd74109
+TX-0025,2025-01-16,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-871.11,actual,bank,195.6,4.0,10,11,b344689d79a3ca8c
+TX-0026,2025-01-17,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,564.34,actual,bank,113.6,4.0,0,0,6397bee6b2ed2829
+TX-0027,2025-01-18,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,713.85,actual,bank,138.9,4.0,0,0,96f7a1b711a56194
+TX-0028,2025-01-19,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,14.2,4.0,0,0,d4259010bf853b97
+TX-0029,2025-01-19,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,accea572e9f50b97
+TX-0030,2025-01-19,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,bf4c36623021fd6c
+TX-0031,2025-01-20,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,255.04,actual,bank,72.4,4.0,0,0,b9b932513849b520
+TX-0032,2025-01-21,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,273.79,actual,bank,77.2,4.0,0,0,f5d9aa86bdb07e30
+TX-0033,2025-01-22,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,346.41,actual,bank,88.2,4.0,0,0,f43b620a034cdb65
+TX-0034,2025-01-22,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-602.5,actual,bank,139.0,4.0,10,12,5d56741d689f3f10
+TX-0035,2025-01-23,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,315.95,actual,bank,77.6,4.0,0,0,5b3cbad8e6e11128
+TX-0036,2025-01-24,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,633.87,actual,bank,145.4,4.0,0,0,192ffbf51bff8d2f
+TX-0037,2025-01-25,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,715.17,actual,bank,144.1,4.0,0,0,64ce9f4c205ff4b0
+TX-0038,2025-01-25,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-965.72,actual,bank,190.1,4.0,10,10,a0124552727f28d7
+TX-0039,2025-01-25,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-841.24,actual,bank,235.8,4.0,10,10,71cfae820bab5565
+TX-0040,2025-01-26,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.3,4.0,0,0,b79edc059db05c31
+TX-0041,2025-01-27,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,248.45,actual,bank,67.9,4.0,0,0,deb0dfd5bed30bcc
+TX-0042,2025-01-28,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,270.62,actual,bank,70.7,4.0,0,0,8c64abf88d664877
+TX-0043,2025-01-28,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-960.48,actual,bank,198.2,4.0,10,10,6434d97d7e35e0a0
+TX-0044,2025-01-29,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,274.75,actual,bank,70.6,4.0,0,0,dd7f8c95ea0a8cec
+TX-0045,2025-01-30,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,375.82,actual,bank,80.4,4.0,0,0,ffcbf724e2dcbede
+TX-0046,2025-01-31,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,692.42,actual,bank,131.2,4.0,0,0,b750b857bc8f2f37
+TX-0047,2025-01-31,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-676.35,actual,bank,149.5,4.0,10,10,021bc660b32efa94
+TX-0048,2025-01-31,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-615.72,actual,bank,159.6,4.0,10,10,5e27b693519f5f05
+TX-0049,2025-02-01,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,742.33,actual,bank,149.8,4.0,0,0,7e706e4ff5802cca
+TX-0050,2025-02-02,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,16.3,4.0,0,0,2da687643a16adc6
+TX-0051,2025-02-03,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,252.5,actual,bank,66.9,4.0,0,0,de02199b0b5381ee
+TX-0052,2025-02-03,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-703.72,actual,bank,159.3,4.0,10,10,ae3bbfae879789d3
+TX-0053,2025-02-04,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,296.39,actual,bank,75.4,4.0,0,0,160bf6ab6a8b54f5
+TX-0054,2025-02-05,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,284.46,actual,bank,74.9,4.0,0,0,8b4f67792f22f2c0
+TX-0055,2025-02-05,Monthly lease & utilities (Feb 2025),Rent,expense,,-616.04,actual,bank,388.0,4.0,0,0,1a6aa7168ed6549a
+TX-0056,2025-02-06,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,322.94,actual,bank,77.4,4.0,0,0,134d560f0567eb1e
+TX-0057,2025-02-06,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-988.1,actual,bank,210.5,4.0,10,11,e23a76c2c2b36ed2
+TX-0058,2025-02-06,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-942.78,actual,bank,243.5,4.0,10,11,c29f48681b95f714
+TX-0059,2025-02-07,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,601.6,actual,bank,122.8,4.0,0,0,0c29cac0a24891a5
+TX-0060,2025-02-08,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,783.01,actual,bank,135.3,4.0,0,0,67e3d136d27a2c7b
+TX-0061,2025-02-09,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,14.7,4.01,0,0,befc8c1ab660007e
+TX-0062,2025-02-09,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,4d201fcdf4933995
+TX-0063,2025-02-10,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,229.42,actual,bank,69.2,4.0,0,0,5706289815044f8c
+TX-0064,2025-02-10,Monthly payroll (Feb 2025),Payroll,expense,,-575.13,actual,bank,650.3,4.0,0,0,f5725d93d6da54dc
+TX-0065,2025-02-11,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,266.47,actual,bank,73.1,4.0,0,0,a8faf338ac5fec3b
+TX-0066,2025-02-12,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,314.49,actual,bank,88.9,4.0,0,0,00d31d0c2d49aea0
+TX-0067,2025-02-12,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-641.77,actual,bank,160.6,4.0,10,12,149aefe3630b11d4
+TX-0068,2025-02-12,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-593.24,actual,bank,164.5,4.0,10,12,cf6bc4927ed55c69
+TX-0069,2025-02-13,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,350.1,actual,bank,83.5,4.0,0,0,a1abce43a9344059
+TX-0070,2025-02-14,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,565.21,actual,bank,123.9,4.0,0,0,dd65479b0ccb5dfb
+TX-0071,2025-02-15,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,672.09,actual,bank,141.1,4.0,0,0,fa5e8b0228929d08
+TX-0072,2025-02-15,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-897.77,actual,bank,230.3,4.0,10,10,42c6374e8df0fe1c
+TX-0073,2025-02-16,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,16.3,3.99,0,0,7bbe9ce404e18eae
+TX-0074,2025-02-17,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,223.86,actual,bank,70.7,4.0,0,0,2a1c0e7244b48e36
+TX-0075,2025-02-18,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,258.37,actual,bank,67.0,4.0,0,0,7a3a7180c067f9db
+TX-0076,2025-02-18,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-790.4,actual,bank,192.0,4.0,10,10,3f7905bf923399ac
+TX-0077,2025-02-18,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-797.74,actual,bank,216.0,4.0,10,10,6f851be19334224e
+TX-0078,2025-02-19,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,296.66,actual,bank,82.0,4.0,0,0,63eb1801a2b03c0a
+TX-0079,2025-02-20,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,339.04,actual,bank,79.4,4.0,0,0,63db7e6d4414aa6e
+TX-0080,2025-02-21,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,578.71,actual,bank,115.7,4.0,0,0,9bb2fb59a26835bc
+TX-0081,2025-02-21,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-655.39,actual,bank,129.3,4.0,10,10,b40a0039549b7adb
+TX-0082,2025-02-22,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,726.99,actual,bank,123.8,4.0,0,0,07d99d0c5fe68f7d
+TX-0083,2025-02-23,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,15.6,3.99,0,0,6649c8e7c994220b
+TX-0084,2025-02-24,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,260.78,actual,bank,72.0,4.0,0,0,7d5e9fdee3f21786
+TX-0085,2025-02-24,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-687.5,actual,bank,153.5,4.0,10,10,00b14ba92a7756fb
+TX-0086,2025-02-24,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-588.21,actual,bank,166.8,4.0,10,10,39f74ccdce0415d1
+TX-0087,2025-02-25,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,264.53,actual,bank,80.9,4.0,0,0,a7c65642819df37e
+TX-0088,2025-02-26,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,323.63,actual,bank,79.8,4.0,0,0,bd0b8c9c258c1c12
+TX-0089,2025-02-27,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,384.66,actual,bank,82.1,4.0,0,0,d1fc89de00b01dd2
+TX-0090,2025-02-27,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-916.52,actual,bank,212.8,4.0,10,11,1daff490401fa1aa
+TX-0091,2025-02-28,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,591.53,actual,bank,136.0,4.0,0,0,580ecca874a26d10
+TX-0092,2025-03-01,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,715.07,actual,bank,123.4,4.0,0,0,20c45aaa5b2231a3
+TX-0093,2025-03-02,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,14.2,4.0,0,0,910b8556d081043a
+TX-0094,2025-03-02,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,2546afa9f2444090
+TX-0095,2025-03-02,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,b1a3770eaf491f7c
+TX-0096,2025-03-03,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,242.63,actual,bank,68.5,4.0,0,0,d7cbf1f90e0ae829
+TX-0097,2025-03-04,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,238.07,actual,bank,73.0,4.0,0,0,2c7002520db233ba
+TX-0098,2025-03-05,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,290.84,actual,bank,82.9,4.0,0,0,89981aa02c96b009
+TX-0099,2025-03-05,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-687.26,actual,bank,143.8,4.0,10,12,24f038d9bd35e0ba
+TX-0100,2025-03-05,Monthly lease & utilities (Mar 2025),Rent,expense,,-710.44,actual,bank,388.0,4.0,0,0,72714fdd3f694571
+TX-0101,2025-03-06,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,321.71,actual,bank,84.0,4.0,0,0,8c98799e1a81ae29
+TX-0102,2025-03-07,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,711.26,actual,bank,132.9,4.0,0,0,57ced9eb6829b5c8
+TX-0103,2025-03-08,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,827.07,actual,bank,146.7,4.0,0,0,d4f857f06e7309c9
+TX-0104,2025-03-08,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-887.46,actual,bank,241.3,4.0,10,10,b99a299445ef8e8c
+TX-0105,2025-03-08,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-1027.1,actual,bank,186.8,4.0,10,10,230f6d42f91423c0
+TX-0106,2025-03-09,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,15.3,3.99,0,0,2735fb38e73b8c5f
+TX-0107,2025-03-10,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,241.6,actual,bank,68.6,4.0,0,0,094319460a5e54eb
+TX-0108,2025-03-10,Monthly payroll (Mar 2025),Payroll,expense,,-736.0,actual,bank,650.3,4.0,0,0,37b66cb25b5fd0e3
+TX-0109,2025-03-11,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,217.02,actual,bank,62.0,4.0,0,0,9a23c56e7df71014
+TX-0110,2025-03-11,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-983.31,actual,bank,195.9,4.0,10,10,9ba4e386a93b3d00
+TX-0111,2025-03-12,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,302.52,actual,bank,76.7,4.0,0,0,83ab394d6cda9866
+TX-0112,2025-03-13,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,335.72,actual,bank,80.3,4.0,0,0,bf46f9110aa581e7
+TX-0113,2025-03-14,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,654.76,actual,bank,121.1,4.0,0,0,d47fc60edc53547c
+TX-0114,2025-03-14,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-621.46,actual,bank,127.7,4.0,10,10,32a3d52bec4bfa0f
+TX-0115,2025-03-14,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-588.85,actual,bank,144.8,4.0,10,10,70a72f112cf59e9d
+TX-0116,2025-03-15,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,789.81,actual,bank,151.2,4.0,0,0,da5a3f1d940710d1
+TX-0117,2025-03-16,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,15.1,4.0,0,0,8ad12c19b9420ec2
+TX-0118,2025-03-17,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,201.4,actual,bank,61.3,4.0,0,0,b63a38c8fed814cb
+TX-0119,2025-03-17,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-594.4,actual,bank,147.5,4.0,10,10,6cc7aceb4228d5e9
+TX-0120,2025-03-18,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,293.77,actual,bank,72.4,4.0,0,0,2dd7e0d555fcd3bb
+TX-0121,2025-03-19,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,299.19,actual,bank,70.4,4.0,0,0,c351faddd0dd52d0
+TX-0122,2025-03-20,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,400.94,actual,bank,85.4,4.0,0,0,25d64625ddd73eb7
+TX-0123,2025-03-20,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-1008.14,actual,bank,200.1,4.0,10,11,fd65ad89a8a8160d
+TX-0124,2025-03-20,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-790.0,actual,bank,183.5,4.0,10,11,ab09efe102396100
+TX-0125,2025-03-20,Quarterly tax & insurance (Mar 2025),Tax,expense,,-882.7,actual,bank,174.9,4.0,0,0,ac486b5258638b80
+TX-0126,2025-03-21,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,614.1,actual,bank,134.7,4.0,0,0,00454c38f2c63cb0
+TX-0127,2025-03-22,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,823.03,actual,bank,143.2,4.0,0,0,cd70999239f74aa1
+TX-0128,2025-03-23,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,16.1,4.01,0,0,51c22750fdd266c0
+TX-0129,2025-03-23,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,bde9bf649e711cdd
+TX-0130,2025-03-24,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,248.99,actual,bank,73.1,4.0,0,0,4b5782311dd86d27
+TX-0131,2025-03-25,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,291.16,actual,bank,78.3,4.0,0,0,a3615de2852d39b0
+TX-0132,2025-03-26,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,263.29,actual,bank,74.5,4.0,0,0,9beeb215d3360f76
+TX-0133,2025-03-26,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-710.34,actual,bank,141.7,4.0,10,12,3cb91cf9a431d8df
+TX-0134,2025-03-26,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-597.28,actual,bank,127.4,4.0,10,12,98c4aba114091fe0
+TX-0135,2025-03-27,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,317.36,actual,bank,69.2,4.0,0,0,e07d74d3849cf7e5
+TX-0136,2025-03-28,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,576.59,actual,bank,115.3,4.0,0,0,282cf7a3cb01d225
+TX-0137,2025-03-29,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,724.06,actual,bank,151.5,4.0,0,0,222be62fa2fe961d
+TX-0138,2025-03-29,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-808.08,actual,bank,224.6,4.0,10,10,574343ac25db00f7
+TX-0139,2025-03-30,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,14.8,4.0,0,0,842b52985d958311
+TX-0140,2025-03-31,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,202.19,actual,bank,65.5,4.0,0,0,ef4972aa05bf4001
+TX-0141,2025-04-01,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,247.61,actual,bank,69.3,4.0,0,0,30a638332be4d7af
+TX-0142,2025-04-01,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-838.48,actual,bank,193.4,4.0,10,10,6560d7519f82eea7
+TX-0143,2025-04-01,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-955.41,actual,bank,199.4,4.0,10,10,8efc57c5a15888c5
+TX-0144,2025-04-02,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,288.39,actual,bank,70.7,4.0,0,0,2d23c38affee4276
+TX-0145,2025-04-03,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,372.61,actual,bank,89.5,4.0,0,0,a2cdb4bf30a663f9
+TX-0146,2025-04-04,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,529.95,actual,bank,121.3,4.0,0,0,1e379e91d174072e
+TX-0147,2025-04-04,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-671.61,actual,bank,142.1,4.0,10,10,dee9b849550de8d7
+TX-0148,2025-04-05,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,730.77,actual,bank,134.5,4.0,0,0,53f2bfbc41d067c2
+TX-0149,2025-04-05,Monthly lease & utilities (Apr 2025),Rent,expense,,-799.25,actual,bank,388.0,4.0,0,2,21a589d5f967d9c2
+TX-0150,2025-04-06,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,15.3,3.99,0,0,b35128f2222e1e31
+TX-0151,2025-04-07,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,231.46,actual,bank,70.1,4.0,0,0,ae13441886813012
+TX-0152,2025-04-07,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-585.62,actual,bank,124.8,4.0,10,10,e9e39702d2f3e9cf
+TX-0153,2025-04-07,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-665.22,actual,bank,129.7,4.0,10,10,aca101bd4d7baba0
+TX-0154,2025-04-08,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,247.77,actual,bank,73.3,4.0,0,0,a26ca38886144b4d
+TX-0155,2025-04-09,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,239.36,actual,bank,66.1,4.0,0,0,15cb8fb505c95062
+TX-0156,2025-04-10,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,347.45,actual,bank,74.0,4.0,0,0,3aca5c540e3a9c37
+TX-0157,2025-04-10,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-913.71,actual,bank,235.1,4.0,10,12,ad703153d33b52cb
+TX-0158,2025-04-10,Monthly payroll (Apr 2025),Payroll,expense,,-959.09,actual,bank,650.3,4.0,0,0,99281c78dda30c2b
+TX-0159,2025-04-11,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,732.99,actual,bank,146.5,4.0,0,0,5eac50ceb3341d9f
+TX-0160,2025-04-12,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,787.34,actual,bank,146.1,4.0,0,0,67d8ef96a3288afc
+TX-0161,2025-04-13,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.2,3.99,0,0,f8c2ddccd39cacd2
+TX-0162,2025-04-13,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,53992c6a9225f77a
+TX-0163,2025-04-13,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,4c830efc89c75c38
+TX-0164,2025-04-14,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,231.17,actual,bank,69.9,4.0,0,0,f953349988b8f546
+TX-0165,2025-04-15,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,270.96,actual,bank,80.3,4.0,0,0,d93bab55acd78ba8
+TX-0166,2025-04-16,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,344.11,actual,bank,85.6,4.0,0,0,624d7c86eb003a0f
+TX-0167,2025-04-16,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-599.85,actual,bank,147.1,4.0,10,12,5272461055046e7a
+TX-0168,2025-04-17,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,334.35,actual,bank,81.5,4.0,0,0,a49becb199e0ed1f
+TX-0169,2025-04-18,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,597.61,actual,bank,125.4,4.0,0,0,824966655d4e2f11
+TX-0170,2025-04-19,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,642.24,actual,bank,135.0,4.0,0,0,17823205f7a558be
+TX-0171,2025-04-19,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-911.8,actual,bank,211.4,4.0,10,10,721dfc7d286a1e34
+TX-0172,2025-04-19,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-984.88,actual,bank,201.4,4.0,10,10,736c8339c8914713
+TX-0173,2025-04-20,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,13.4,3.99,0,0,b1542f1483b744ab
+TX-0174,2025-04-21,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,235.29,actual,bank,77.5,4.0,0,0,35b48506a8f54717
+TX-0175,2025-04-22,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,314.16,actual,bank,77.9,4.0,0,0,6d4c048ed100f30a
+TX-0176,2025-04-22,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-1019.58,actual,bank,207.7,4.0,10,10,83cbe4fb51c3a792
+TX-0177,2025-04-23,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,269.8,actual,bank,71.0,4.0,0,0,1bfb616c7feb4bc8
+TX-0178,2025-04-24,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,356.64,actual,bank,80.7,4.0,0,0,cfecf3b775f05698
+TX-0179,2025-04-25,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,619.07,actual,bank,124.2,4.0,0,0,f20618df303acc0f
+TX-0180,2025-04-25,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-695.76,actual,bank,159.1,4.0,10,10,eb840c911f48231c
+TX-0181,2025-04-25,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-717.28,actual,bank,161.8,4.0,10,10,7923c9323f3b4f44
+TX-0182,2025-04-26,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,659.56,actual,bank,126.7,4.0,0,0,985dc7a3b5d3f9c2
+TX-0183,2025-04-27,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,17.3,3.99,0,0,8ad5af28990e3f56
+TX-0184,2025-04-28,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,215.75,actual,bank,71.5,4.0,0,0,78fed947d2194c7f
+TX-0185,2025-04-28,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-594.95,actual,bank,136.2,4.0,10,11,ad439f2a827203c5
+TX-0186,2025-04-29,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,301.7,actual,bank,79.0,4.0,0,0,5ee91c3b992ae891
+TX-0187,2025-04-30,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,290.34,actual,bank,81.9,4.0,0,0,a2cb3d320260ac85
+TX-0188,2025-05-01,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,327.01,actual,bank,83.2,4.0,0,0,c6a367cda07d31b1
+TX-0189,2025-05-01,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-899.37,actual,bank,200.7,4.0,10,11,8c3cbce170a1d60b
+TX-0190,2025-05-01,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-1022.81,actual,bank,195.6,4.0,10,11,266cb17037ad8e62
+TX-0191,2025-05-02,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,723.84,actual,bank,133.6,4.0,0,0,96bc3f1d8f712acb
+TX-0192,2025-05-03,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,700.49,actual,bank,136.7,4.0,0,0,bebc86d1cd9ce5fd
+TX-0193,2025-05-04,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,13.8,3.99,0,0,c2182b471d42ff29
+TX-0194,2025-05-04,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,d6d7f9c02cbe2fc7
+TX-0195,2025-05-05,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,255.91,actual,bank,72.0,4.0,0,0,93cb5df5c0d64fdd
+TX-0196,2025-05-05,Monthly lease & utilities (May 2025),Rent,expense,,-669.91,actual,bank,388.0,4.0,0,0,09e1ec758458b8b1
+TX-0197,2025-05-06,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,221.21,actual,bank,63.6,4.0,0,0,0537f4e3c86a582e
+TX-0198,2025-05-07,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,301.35,actual,bank,79.4,4.0,0,0,417cc7a8bd49d065
+TX-0199,2025-05-07,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-585.45,actual,bank,154.9,4.0,10,12,56f6db2eaff09ef7
+TX-0200,2025-05-07,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-627.94,actual,bank,134.8,4.0,10,12,9d99a6ed78494990
+TX-0201,2025-05-08,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,337.89,actual,bank,84.3,4.0,0,0,d4519748469c3388
+TX-0202,2025-05-09,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,588.64,actual,bank,115.2,4.0,0,0,73a5ec71110ade02
+TX-0203,2025-05-10,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,608.64,actual,bank,128.3,4.0,0,0,e42c49ddea9f585d
+TX-0204,2025-05-10,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-824.0,actual,bank,201.3,4.0,10,10,58b3addfc8d333d3
+TX-0205,2025-05-10,Monthly payroll (May 2025),Payroll,expense,,-985.4,actual,bank,650.3,4.0,0,2,1e7c84c44e2ce39a
+TX-0206,2025-05-11,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,15.0,4.0,0,0,28d534203471c84f
+TX-0207,2025-05-12,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,245.6,actual,bank,64.5,4.0,0,0,e1b683b528f6eea0
+TX-0208,2025-05-13,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,327.11,actual,bank,86.0,4.0,0,0,153ebdbc956aab50
+TX-0209,2025-05-13,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-815.38,actual,bank,183.3,4.0,10,10,44409549207b7bdd
+TX-0210,2025-05-13,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-887.24,actual,bank,209.5,4.0,10,10,9374c623533d7064
+TX-0211,2025-05-14,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,300.72,actual,bank,77.2,4.0,0,0,824d87e820e58a1e
+TX-0212,2025-05-15,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,322.4,actual,bank,80.9,4.0,0,0,2759726c8763532f
+TX-0213,2025-05-16,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,534.1,actual,bank,123.6,4.0,0,0,b921ec509d9c5beb
+TX-0214,2025-05-16,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-646.66,actual,bank,156.1,4.0,10,10,7f91258ae39143f3
+TX-0215,2025-05-17,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,700.31,actual,bank,120.8,4.0,0,0,7b913c6cac86b8ff
+TX-0216,2025-05-18,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,17.5,4.01,0,0,ec20fb62ab66afa2
+TX-0217,2025-05-19,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,251.64,actual,bank,66.4,4.0,0,0,94dc2040540e747a
+TX-0218,2025-05-19,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-649.43,actual,bank,131.4,4.0,10,11,acb39a1d2dafee66
+TX-0219,2025-05-19,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-710.01,actual,bank,126.9,4.0,10,11,75e2e3f6f7124105
+TX-0220,2025-05-20,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,291.0,actual,bank,79.5,4.0,0,0,af334337d383f8e9
+TX-0221,2025-05-21,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,297.86,actual,bank,74.3,4.0,0,0,5478b5fa71b9cab9
+TX-0222,2025-05-22,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,317.72,actual,bank,79.7,4.0,0,0,c62ba37219bb5c68
+TX-0223,2025-05-22,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-787.98,actual,bank,189.0,4.0,10,11,8f2d73822c73134f
+TX-0224,2025-05-23,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,683.03,actual,bank,129.7,4.0,0,0,204aaee7c23a3674
+TX-0225,2025-05-24,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,779.43,actual,bank,144.7,4.0,0,0,ea2485f4577793df
+TX-0226,2025-05-25,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,15.5,3.99,0,0,0ac5ce7f20ce3dec
+TX-0227,2025-05-25,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,0a29d03f1bfda4a0
+TX-0228,2025-05-25,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,c78fbe5c39833648
+TX-0229,2025-05-26,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,233.96,actual,bank,72.4,4.0,0,0,4160a3ddf6baed27
+TX-0230,2025-05-27,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,237.55,actual,bank,66.9,4.0,0,0,8f8f987fa6892d2e
+TX-0231,2025-05-28,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,308.51,actual,bank,75.6,4.0,0,0,42cf1daea6c96868
+TX-0232,2025-05-28,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-591.67,actual,bank,165.2,4.0,10,13,8732554365886ff6
+TX-0233,2025-05-29,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,391.81,actual,bank,87.6,4.0,0,0,16a1828721ccd575
+TX-0234,2025-05-30,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,544.03,actual,bank,123.2,4.0,0,0,9dc0c73ba7a9fcf2
+TX-0235,2025-05-31,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,725.66,actual,bank,124.6,4.0,0,0,8a1e0dad0bf142f5
+TX-0236,2025-05-31,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-827.18,actual,bank,180.8,4.0,10,10,f5efe37777e0b2b8
+TX-0237,2025-05-31,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-889.94,actual,bank,192.2,4.0,10,10,15bf560ef2ad217f
+TX-0238,2025-06-01,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,17.7,4.0,0,0,b9d0b1c67eb2bbb3
+TX-0239,2025-06-02,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,310.83,actual,bank,85.2,4.0,0,0,dbca0a73c154f1f8
+TX-0240,2025-06-03,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,268.76,actual,bank,78.8,4.0,0,0,ba4f7dd9ab096b03
+TX-0241,2025-06-03,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-1007.87,actual,bank,182.2,4.0,10,10,3eed6a2f98a13f6f
+TX-0242,2025-06-04,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,306.16,actual,bank,85.4,4.0,0,0,ccfd16faf5c1a6bb
+TX-0243,2025-06-05,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,373.88,actual,bank,84.3,4.0,0,0,6d4f9eec24e54658
+TX-0244,2025-06-05,Monthly lease & utilities (Jun 2025),Rent,expense,,-960.79,actual,bank,388.0,4.0,0,0,9889c0dbeba1d465
+TX-0245,2025-06-06,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,838.96,actual,bank,155.5,4.0,0,0,d6635095ad09c240
+TX-0246,2025-06-06,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-638.76,actual,bank,152.1,4.0,10,10,d1466ba91c98df18
+TX-0247,2025-06-06,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-619.32,actual,bank,135.4,4.0,10,10,9ff33579adb42f57
+TX-0248,2025-06-07,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,731.77,actual,bank,143.9,4.0,0,0,b273d503ce4a24f5
+TX-0249,2025-06-08,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,18.2,4.0,0,0,61b069387deb1547
+TX-0250,2025-06-09,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,255.61,actual,bank,78.4,4.0,0,0,40a109cbdcf6677d
+TX-0251,2025-06-09,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-704.93,actual,bank,149.8,4.0,10,10,0187747bd12bd716
+TX-0252,2025-06-10,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,349.76,actual,bank,87.9,4.0,0,0,a3da63ca2e0a4eab
+TX-0253,2025-06-10,Monthly payroll (Jun 2025),Payroll,expense,,-939.56,actual,bank,650.3,4.0,0,0,8cb83118d581f9ff
+TX-0254,2025-06-11,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,349.09,actual,bank,82.6,4.0,0,0,ecb881bef54c446c
+TX-0255,2025-06-12,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,384.99,actual,bank,97.9,4.0,0,0,9db6f904cb1d21aa
+TX-0256,2025-06-12,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-954.4,actual,bank,234.2,4.0,10,11,d3cd705a86c5f257
+TX-0257,2025-06-12,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-1002.16,actual,bank,180.5,4.0,10,11,fc391b1aa41c7316
+TX-0258,2025-06-13,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,604.29,actual,bank,135.0,4.0,0,0,f291cd3d27be39dc
+TX-0259,2025-06-14,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,757.91,actual,bank,143.7,4.0,0,0,b0dd53dbe86df810
+TX-0260,2025-06-15,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,17.1,4.01,0,0,ceedabb9d1ef09df
+TX-0261,2025-06-15,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,2cece396ef6891bb
+TX-0262,2025-06-16,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,287.74,actual,bank,78.1,4.0,0,0,9fd1fb3db4acdcb5
+TX-0263,2025-06-17,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,311.06,actual,bank,85.2,4.0,0,0,2f0372972aac5625
+TX-0264,2025-06-18,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,343.9,actual,bank,93.9,4.0,0,0,de910e2719dcb9cb
+TX-0265,2025-06-18,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-567.52,actual,bank,162.3,4.0,10,12,7a98094ef04e0a55
+TX-0266,2025-06-18,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-705.23,actual,bank,152.0,4.0,10,12,90d1c198a0e0c4a7
+TX-0267,2025-06-19,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,380.14,actual,bank,92.0,4.0,0,0,878afcc59d21e9ba
+TX-0268,2025-06-20,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,703.8,actual,bank,154.5,4.0,0,0,311402541ed21d31
+TX-0269,2025-06-20,Quarterly tax & insurance (Jun 2025),Tax,expense,,-737.55,actual,bank,174.9,4.0,0,0,d5491e3c68dad240
+TX-0270,2025-06-21,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,821.92,actual,bank,148.4,4.0,0,0,b14869b912962c65
+TX-0271,2025-06-21,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-902.55,actual,bank,229.4,4.0,10,10,d8df25b5ea9e7891
+TX-0272,2025-06-22,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,18.1,3.99,0,0,f28dc2782e06e2a1
+TX-0273,2025-06-23,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,253.39,actual,bank,72.6,4.0,0,0,799a049e6131ed33
+TX-0274,2025-06-24,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,325.74,actual,bank,94.5,4.0,0,0,86f21a4eca0c8dcf
+TX-0275,2025-06-24,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-795.45,actual,bank,234.6,4.0,10,10,5a4944c2670c102b
+TX-0276,2025-06-24,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-800.8,actual,bank,196.4,4.0,10,10,f0e3ba5752e23325
+TX-0277,2025-06-25,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,323.97,actual,bank,76.9,4.0,0,0,5c4661eedfa6b5c8
+TX-0278,2025-06-26,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,334.01,actual,bank,82.2,4.0,0,0,241a22d513535dd6
+TX-0279,2025-06-27,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,642.54,actual,bank,146.1,4.0,0,0,8fedc40027017934
+TX-0280,2025-06-27,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-723.21,actual,bank,165.2,4.0,10,10,5706e27b567712f6
+TX-0281,2025-06-28,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,816.56,actual,bank,168.7,4.0,0,0,3c9ee853af5000ee
+TX-0282,2025-06-29,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,19.0,4.01,0,0,de64804fe0308107
+TX-0283,2025-06-30,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,287.08,actual,bank,78.2,4.0,0,0,52a47599aa5b916a
+TX-0284,2025-06-30,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-590.6,actual,bank,144.8,4.0,10,10,70595c60e92ad52d
+TX-0285,2025-06-30,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-698.36,actual,bank,151.3,4.0,10,10,c7e2a2f8f18c9b96
+TX-0286,2025-07-01,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,308.1,actual,bank,89.6,4.0,0,0,1bf36358090e5b46
+TX-0287,2025-07-02,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,414.61,actual,bank,99.1,4.0,0,0,b9f6a825e8f1aa8b
+TX-0288,2025-07-03,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,335.09,actual,bank,88.7,4.0,0,0,88502ad6cba3be43
+TX-0289,2025-07-03,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-967.64,actual,bank,242.8,4.0,10,12,4304cbae6262d10a
+TX-0290,2025-07-04,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,723.5,actual,bank,137.1,4.0,0,0,cbd090ddaf4cbfc2
+TX-0291,2025-07-05,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,950.13,actual,bank,171.1,4.0,0,0,8adf292d405b9a4b
+TX-0292,2025-07-05,Monthly lease & utilities (Jul 2025),Rent,expense,,-878.7,actual,bank,388.0,4.0,0,2,891761e37f31a3e3
+TX-0293,2025-07-06,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,17.4,4.01,0,0,29f9ea90f0d4a738
+TX-0294,2025-07-06,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,4f89094c81c2bb5e
+TX-0295,2025-07-06,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,cc81bf1aaf5c7638
+TX-0296,2025-07-07,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,234.54,actual,bank,77.5,4.0,0,0,7bbb4d2d92a9e379
+TX-0297,2025-07-08,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,244.64,actual,bank,70.7,4.0,0,0,ee220041a0e0aaee
+TX-0298,2025-07-09,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,332.31,actual,bank,91.8,4.0,0,0,cedcf90b0c01bc26
+TX-0299,2025-07-09,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-599.47,actual,bank,160.6,4.0,10,12,20367b8ce36ca40f
+TX-0300,2025-07-10,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,391.7,actual,bank,90.1,4.0,0,0,d04491156f398a01
+TX-0301,2025-07-10,Monthly payroll (Jul 2025),Payroll,expense,,-806.16,actual,bank,650.3,4.0,0,0,06416b4ae72d8c4c
+TX-0302,2025-07-11,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,741.12,actual,bank,152.9,4.0,0,0,e878179effa083db
+TX-0303,2025-07-12,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,782.15,actual,bank,145.6,4.0,0,0,68de38f264117174
+TX-0304,2025-07-12,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-849.0,actual,bank,231.1,4.0,10,10,839f1f93d7385579
+TX-0305,2025-07-12,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-937.24,actual,bank,218.4,4.0,10,10,e2baa6b38c537bdd
+TX-0306,2025-07-13,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.3,3.99,0,0,b31dd0d141f1ff05
+TX-0307,2025-07-14,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,313.07,actual,bank,82.6,4.0,0,0,f096bbadc27ad53d
+TX-0308,2025-07-15,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,258.91,actual,bank,77.8,4.0,0,0,d48731f0f551e743
+TX-0309,2025-07-15,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-986.32,actual,bank,194.0,4.0,10,10,f9f2236831394039
+TX-0310,2025-07-16,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,311.71,actual,bank,76.5,4.0,0,0,e9d76adbc6fe00ff
+TX-0311,2025-07-17,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,396.53,actual,bank,93.7,4.0,0,0,1a28be2aa55a7926
+TX-0312,2025-07-18,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,876.65,actual,bank,160.7,4.0,0,0,71756e568321b5f1
+TX-0313,2025-07-18,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-645.76,actual,bank,143.0,4.0,10,10,fb79e487516999aa
+TX-0314,2025-07-18,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-579.62,actual,bank,138.8,4.0,10,10,f1e6394473ac7381
+TX-0315,2025-07-19,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,813.56,actual,bank,138.9,4.0,0,0,ce6a6f9e50f18bed
+TX-0316,2025-07-20,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,16.5,4.0,0,0,df9c6aeb02f193dc
+TX-0317,2025-07-21,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,296.09,actual,bank,88.2,4.0,0,0,04de936efb80da9e
+TX-0318,2025-07-21,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-707.51,actual,bank,128.2,4.0,10,10,d220dbcf078a88a9
+TX-0319,2025-07-22,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,321.38,actual,bank,90.4,4.0,0,0,2f2aec2627f78b33
+TX-0320,2025-07-23,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,324.33,actual,bank,89.8,4.0,0,0,6d2dd74268558a8e
+TX-0321,2025-07-24,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,350.84,actual,bank,80.0,4.0,0,0,68f5811affea46b7
+TX-0322,2025-07-24,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-903.57,actual,bank,182.1,4.0,10,11,6bfd6524b51b7459
+TX-0323,2025-07-24,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-888.76,actual,bank,202.3,4.0,10,11,c75c34f63bb493bd
+TX-0324,2025-07-25,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,671.23,actual,bank,125.9,4.0,0,0,dbd5a3db9f16c8e1
+TX-0325,2025-07-26,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,783.62,actual,bank,149.3,4.0,0,0,2776e13358353bad
+TX-0326,2025-07-27,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,15.2,4.0,0,0,d6f28258a6d207b0
+TX-0327,2025-07-27,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,2a5b057d87e6f736
+TX-0328,2025-07-28,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,263.85,actual,bank,82.7,4.0,0,0,d5db82f25fc11439
+TX-0329,2025-07-29,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,277.26,actual,bank,79.8,4.0,0,0,75d299ebaf5a3f8f
+TX-0330,2025-07-30,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,374.49,actual,bank,86.1,4.0,0,0,78e451997ff40184
+TX-0331,2025-07-30,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-692.58,actual,bank,125.6,4.0,10,12,51c5258af1e1cc33
+TX-0332,2025-07-30,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-564.9,actual,bank,132.1,4.0,10,12,f7f99bd3825d2cce
+TX-0333,2025-07-31,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,458.52,actual,bank,99.2,4.0,0,0,e4f51510d98dc245
+TX-0334,2025-08-01,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,686.01,actual,bank,140.2,4.0,0,0,dd2330a609fce8a1
+TX-0335,2025-08-02,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,764.82,actual,bank,143.1,4.0,0,0,3c5098c40c7728b0
+TX-0336,2025-08-02,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-822.21,actual,bank,226.3,4.0,10,10,9b507878674c21e3
+TX-0337,2025-08-03,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,19.1,3.99,0,0,ddfc26af80adac7e
+TX-0338,2025-08-04,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,240.63,actual,bank,79.8,4.0,0,0,1636e70251c7b5d0
+TX-0339,2025-08-05,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,317.66,actual,bank,89.0,4.0,0,0,40bae40ea32568f9
+TX-0340,2025-08-05,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-784.91,actual,bank,225.3,4.0,10,13,67b5fbd02474bfbb
+TX-0341,2025-08-05,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-840.8,actual,bank,227.2,4.0,10,13,97f5397344ae4f64
+TX-0342,2025-08-05,Monthly lease & utilities (Aug 2025),Rent,expense,,-894.1,actual,bank,388.0,4.0,0,0,b046bbb26d516e80
+TX-0343,2025-08-06,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,370.49,actual,bank,84.7,4.0,0,0,da2db50744a2a909
+TX-0344,2025-08-07,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,347.48,actual,bank,82.6,4.0,0,0,6e7a8423d2119948
+TX-0345,2025-08-08,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,846.67,actual,bank,161.6,4.0,0,0,471ced187dfa3211
+TX-0346,2025-08-08,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-591.66,actual,bank,164.0,4.0,10,10,3bd7aad2956364f2
+TX-0347,2025-08-09,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,704.08,actual,bank,145.2,4.0,0,0,02c8b63f423351e9
+TX-0348,2025-08-10,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,16.4,3.99,0,0,7149615fdae0eacb
+TX-0349,2025-08-10,Monthly payroll (Aug 2025),Payroll,expense,,-0.0,actual,bank,650.3,4.0,0,1,6f05fac02bff615a
+TX-0350,2025-08-11,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,284.21,actual,bank,81.8,4.0,0,0,322c7ed4facf882e
+TX-0351,2025-08-11,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-564.45,actual,bank,150.9,4.0,10,10,7b8c2acb2e1e9b7c
+TX-0352,2025-08-11,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-572.54,actual,bank,130.3,4.0,10,10,18becbb26cfc4644
+TX-0353,2025-08-12,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,344.06,actual,bank,83.7,4.0,0,0,ce439b89b105364a
+TX-0354,2025-08-13,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,369.89,actual,bank,98.8,4.0,0,0,be3826dddd9f338b
+TX-0355,2025-08-14,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,342.98,actual,bank,82.3,4.0,0,0,89dfd65201d15f9c
+TX-0356,2025-08-14,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-865.85,actual,bank,189.4,4.0,10,11,4dfb4fa2218a195f
+TX-0357,2025-08-15,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,719.44,actual,bank,156.0,4.0,0,0,1c38f1cb3437f8ae
+TX-0358,2025-08-16,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,784.23,actual,bank,140.5,4.0,0,0,07868bb08ec00330
+TX-0359,2025-08-17,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.8,4.0,0,0,914ab7206e052983
+TX-0360,2025-08-17,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,7c56a715f61b66e0
+TX-0361,2025-08-17,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,d00757dae904fe6d
+TX-0362,2025-08-18,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,291.3,actual,bank,81.2,4.0,0,0,711039144757e27c
+TX-0363,2025-08-19,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,313.48,actual,bank,78.9,4.0,0,0,4b779ba92d20298b
+TX-0364,2025-08-20,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,286.98,actual,bank,77.9,4.0,0,0,f1a7e01d9a13c061
+TX-0365,2025-08-20,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-638.47,actual,bank,155.3,4.0,10,12,0304bcea37df84e4
+TX-0366,2025-08-21,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,374.08,actual,bank,92.2,4.0,0,0,ce37711205954d28
+TX-0367,2025-08-22,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,713.43,actual,bank,151.8,4.0,0,0,190e7a8d93c0a729
+TX-0368,2025-08-23,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,902.35,actual,bank,156.7,4.0,0,0,74c82b128a950003
+TX-0369,2025-08-23,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-821.24,actual,bank,191.2,4.0,10,10,7af23306417ce23c
+TX-0370,2025-08-23,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-900.08,actual,bank,212.5,4.0,10,10,f77206bacbe2636a
+TX-0371,2025-08-24,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,19.5,4.0,0,0,b425df0c59e0d09a
+TX-0372,2025-08-25,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,301.8,actual,bank,80.7,4.0,0,0,1e9d6eb9ff5b7bb2
+TX-0373,2025-08-26,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,275.04,actual,bank,82.8,4.0,0,0,6829e14e6160a8c7
+TX-0374,2025-08-26,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-937.14,actual,bank,243.3,4.0,10,10,e67e0f376935bc33
+TX-0375,2025-08-27,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,343.11,actual,bank,98.5,4.0,0,0,45107d5df2a595e7
+TX-0376,2025-08-28,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,359.35,actual,bank,79.6,4.0,0,0,6cc2c96f5d65c9cf
+TX-0377,2025-08-29,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,576.75,actual,bank,132.0,4.0,0,0,a594437081709641
+TX-0378,2025-08-29,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-620.84,actual,bank,124.9,4.0,10,10,45ac6c4934e85fe3
+TX-0379,2025-08-29,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-652.74,actual,bank,125.5,4.0,10,10,d4ff3d3963f47ac5
+TX-0380,2025-08-30,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,855.91,actual,bank,159.5,4.0,0,0,f011e2cb8962ca94
+TX-0381,2025-08-31,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,18.3,3.99,0,0,f71e57c6a6f1e262
+TX-0382,2025-09-01,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,253.94,actual,bank,68.4,4.0,0,0,3fd0190cc8a9690c
+TX-0383,2025-09-01,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-592.44,actual,bank,168.5,4.0,10,10,fcc0c3e6b4315e14
+TX-0384,2025-09-02,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,274.39,actual,bank,71.6,4.0,0,0,337915387a407b20
+TX-0385,2025-09-03,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,354.43,actual,bank,81.0,4.0,0,0,78afabb6e9331975
+TX-0386,2025-09-04,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,417.06,actual,bank,95.2,4.0,0,0,78937545811f5319
+TX-0387,2025-09-04,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-868.76,actual,bank,217.4,4.0,10,11,bb87de35e765db43
+TX-0388,2025-09-04,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-872.7,actual,bank,188.3,4.0,10,11,6bbafd71fa184568
+TX-0389,2025-09-05,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,601.88,actual,bank,128.4,4.0,0,0,ca7a2100819863e1
+TX-0390,2025-09-05,Monthly lease & utilities (Sep 2025),Rent,expense,,-680.57,actual,bank,388.0,4.0,0,0,4ca483826ea3ea55
+TX-0391,2025-09-06,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,805.99,actual,bank,138.1,4.0,0,0,8f88ee9886030646
+TX-0392,2025-09-07,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,14.2,4.0,0,0,4ce65bf06fcf916a
+TX-0393,2025-09-07,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,ce2a877e2fac0d8b
+TX-0394,2025-09-08,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,242.76,actual,bank,68.4,4.0,0,0,dba0ed89eb5558e8
+TX-0395,2025-09-09,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,268.04,actual,bank,80.4,4.0,0,0,0791a2c4a7c04ad7
+TX-0396,2025-09-10,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,296.2,actual,bank,81.9,4.0,0,0,847f2e938c9d647c
+TX-0397,2025-09-10,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-699.31,actual,bank,163.5,4.0,10,12,06d44c774c57af71
+TX-0398,2025-09-10,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-616.07,actual,bank,148.4,4.0,10,12,08fa9835ee5a37b9
+TX-0399,2025-09-10,Monthly payroll (Sep 2025),Payroll,expense,,-680.21,actual,bank,650.3,4.0,0,0,5689c700e86965c5
+TX-0400,2025-09-11,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,337.11,actual,bank,82.5,4.0,0,0,82552254bff659bc
+TX-0401,2025-09-12,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,616.16,actual,bank,126.3,4.0,0,0,82558ad52b86ce60
+TX-0402,2025-09-13,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,599.34,actual,bank,127.1,4.0,0,0,b092d94061463b5b
+TX-0403,2025-09-13,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-839.87,actual,bank,197.6,4.0,10,10,056a99113eae44b5
+TX-0404,2025-09-14,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,16.6,4.01,0,0,96a5e6d1b415067e
+TX-0405,2025-09-15,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,244.5,actual,bank,71.3,4.0,0,0,4eec208512b51928
+TX-0406,2025-09-16,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,233.35,actual,bank,67.0,4.0,0,0,40618643bc4ef6f7
+TX-0407,2025-09-16,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-998.75,actual,bank,183.4,4.0,10,10,996d6c187410b2c9
+TX-0408,2025-09-16,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-808.49,actual,bank,218.0,4.0,10,10,de070e9223e6d9c5
+TX-0409,2025-09-17,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,281.9,actual,bank,73.6,4.0,0,0,f969c737b4ef18cb
+TX-0410,2025-09-18,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,364.09,actual,bank,81.2,4.0,0,0,a70482f079fdeff7
+TX-0411,2025-09-19,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,534.95,actual,bank,118.4,4.0,0,0,b848e3a980efc74e
+TX-0412,2025-09-19,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-666.72,actual,bank,137.7,4.0,10,10,20ac8ed708f16d2c
+TX-0413,2025-09-20,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,790.12,actual,bank,156.8,4.0,0,0,e9d9ec1b38a4fe9a
+TX-0414,2025-09-20,Quarterly tax & insurance (Sep 2025),Tax,expense,,-835.64,actual,bank,174.9,4.0,0,2,2603be3096981875
+TX-0415,2025-09-21,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,14.4,4.01,0,0,ca954d1cb55bc422
+TX-0416,2025-09-22,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,211.58,actual,bank,66.2,4.0,0,0,2e975c3a10bb31f7
+TX-0417,2025-09-22,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-616.31,actual,bank,161.6,4.0,10,10,b99e0b6bdf84c6b9
+TX-0418,2025-09-22,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-627.37,actual,bank,125.6,4.0,10,10,553bfc50a049eaed
+TX-0419,2025-09-23,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,253.45,actual,bank,77.5,4.0,0,0,8a9bfab36479f388
+TX-0420,2025-09-24,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,313.31,actual,bank,72.0,4.0,0,0,21d7e687ffc48d75
+TX-0421,2025-09-25,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,345.99,actual,bank,82.2,4.0,0,0,01dbbe60bfdb2c38
+TX-0422,2025-09-25,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-824.57,actual,bank,218.1,4.0,10,11,d7f10c6080d98d26
+TX-0423,2025-09-26,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,533.52,actual,bank,114.1,4.0,0,0,3098a2dcb41cccd2
+TX-0424,2025-09-27,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,732.76,actual,bank,127.2,4.0,0,0,c8e9558a8cdc64d4
+TX-0425,2025-09-28,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,12.8,4.01,0,0,21d6ba8fdfe13321
+TX-0426,2025-09-28,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,9894dc4a4343f2a4
+TX-0427,2025-09-28,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,d02fca6ed1fac7cc
+TX-0428,2025-09-29,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,189.77,actual,bank,61.6,4.0,0,0,72ef203b2ab4d3d4
+TX-0429,2025-09-30,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,230.75,actual,bank,70.9,4.0,0,0,721f945934c92930
+TX-0430,2025-10-01,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,231.41,actual,bank,66.5,4.0,0,0,b825e272f87ded82
+TX-0431,2025-10-01,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-653.35,actual,bank,135.0,4.0,10,12,34d9ecf55ec89241
+TX-0432,2025-10-02,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,312.52,actual,bank,84.5,4.0,0,0,51079698717753fe
+TX-0433,2025-10-03,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,697.28,actual,bank,139.3,4.0,0,0,223e298cfdd09889
+TX-0434,2025-10-04,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,729.23,actual,bank,131.3,4.0,0,0,6d0f67126c6eb577
+TX-0435,2025-10-04,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-1003.26,actual,bank,235.8,4.0,10,10,b36ab41bc9f7608a
+TX-0436,2025-10-04,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-1022.78,actual,bank,196.4,4.0,10,10,d3a2a6ae9c5ae2bd
+TX-0437,2025-10-05,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,14.9,4.01,0,0,2b17cf1fc75052c0
+TX-0438,2025-10-05,Monthly lease & utilities (Oct 2025),Rent,expense,,-0.0,actual,bank,388.0,4.0,0,1,0923412de03913f9
+TX-0439,2025-10-06,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,246.25,actual,bank,65.7,4.0,0,0,69bc7468fc22617f
+TX-0440,2025-10-07,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,312.03,actual,bank,79.9,4.0,0,0,01c077825297b1d6
+TX-0441,2025-10-07,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-802.96,actual,bank,219.1,4.0,10,10,7dbd259cb50f764c
+TX-0442,2025-10-08,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,386.51,actual,bank,88.3,4.0,0,0,9cfffb1fc78941c8
+TX-0443,2025-10-09,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,313.22,actual,bank,70.1,4.0,0,0,8bd42ef42deaa664
+TX-0444,2025-10-10,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,582.12,actual,bank,118.6,4.0,0,0,cb244342e0fff224
+TX-0445,2025-10-10,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-572.87,actual,bank,149.1,4.0,10,10,816482a223240149
+TX-0446,2025-10-10,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-628.13,actual,bank,142.2,4.0,10,10,97d46cb49d0f2299
+TX-0447,2025-10-10,Monthly payroll (Oct 2025),Payroll,expense,,-730.74,actual,bank,650.3,4.0,0,0,2125655467e7eac4
+TX-0448,2025-10-11,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,638.53,actual,bank,135.4,4.0,0,0,03d4e7da777f2b7c
+TX-0449,2025-10-12,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,14.1,4.0,0,0,1d08d7ee6f9c368a
+TX-0450,2025-10-13,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,237.88,actual,bank,73.0,4.0,0,0,92a3d05d03fa6780
+TX-0451,2025-10-13,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-690.15,actual,bank,156.7,4.0,10,10,2fc086a8c1f0bea6
+TX-0452,2025-10-14,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,229.36,actual,bank,68.3,4.0,0,0,8b24c6bb14d04435
+TX-0453,2025-10-15,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,280.24,actual,bank,69.2,4.0,0,0,909a9d6e306fe794
+TX-0454,2025-10-16,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,313.83,actual,bank,83.3,4.0,0,0,ebb81fe544fb226d
+TX-0455,2025-10-16,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-865.11,actual,bank,216.3,4.0,10,11,fe70c54c2a32f59b
+TX-0456,2025-10-16,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-1017.92,actual,bank,228.5,4.0,10,11,d088ec554e09a87d
+TX-0457,2025-10-17,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,612.13,actual,bank,124.2,4.0,0,0,5b7e9576ee1386b9
+TX-0458,2025-10-18,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,642.36,actual,bank,125.8,4.0,0,0,b25a5b48468f8bad
+TX-0459,2025-10-19,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,17.4,4.0,0,0,c25b9c6ec3e6ec3d
+TX-0460,2025-10-19,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,2f0da8359deedb57
+TX-0461,2025-10-20,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,186.51,actual,bank,61.0,4.0,0,0,218435dca3e6261f
+TX-0462,2025-10-21,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,325.33,actual,bank,84.0,4.0,0,0,d9ddc8167c51a680
+TX-0463,2025-10-22,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,278.04,actual,bank,66.7,4.0,0,0,0378b2a6e211b4b3
+TX-0464,2025-10-22,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-719.3,actual,bank,168.1,4.0,10,12,f232996075e83e26
+TX-0465,2025-10-22,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-631.21,actual,bank,143.2,4.0,10,12,07aa4fd24965e5bc
+TX-0466,2025-10-23,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,356.34,actual,bank,88.7,4.0,0,0,4fe87f697f0a79e7
+TX-0467,2025-10-24,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,688.2,actual,bank,145.3,4.0,0,0,88352ec48c0754a7
+TX-0468,2025-10-25,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,823.44,actual,bank,149.1,4.0,0,0,e6c619e973561bc0
+TX-0469,2025-10-25,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-1016.5,actual,bank,213.0,4.0,10,10,561b4287a25b5a94
+TX-0470,2025-10-26,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,16.6,4.0,0,0,df022b584b45928e
+TX-0471,2025-10-27,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,277.85,actual,bank,79.5,4.0,0,0,f9c62f9440fcabe5
+TX-0472,2025-10-28,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,265.9,actual,bank,75.1,4.0,0,0,72cb97c84d76e19b
+TX-0473,2025-10-28,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-982.32,actual,bank,181.0,4.0,10,10,ad08804e03e229b3
+TX-0474,2025-10-28,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-953.79,actual,bank,230.9,4.0,10,10,952cd72558af33da
+TX-0475,2025-10-29,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,353.72,actual,bank,86.1,4.0,0,0,f6100e2a55f829de
+TX-0476,2025-10-30,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,308.34,actual,bank,71.1,4.0,0,0,9dea3b870ffbb9f8
+TX-0477,2025-10-31,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,599.38,actual,bank,128.6,4.0,0,0,e218458b5e21ab0d
+TX-0478,2025-10-31,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-697.18,actual,bank,147.7,4.0,10,10,df60da24491df89f
+TX-0479,2025-11-01,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,802.71,actual,bank,160.5,4.0,0,0,08d920931dcbff34
+TX-0480,2025-11-02,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,18.2,3.99,0,0,b40a7f2bf9c57534
+TX-0481,2025-11-03,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,254.74,actual,bank,78.8,4.0,0,0,25a766ae1ba762a5
+TX-0482,2025-11-03,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-728.22,actual,bank,142.7,4.0,10,10,d388c04c163a8eee
+TX-0483,2025-11-03,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-689.01,actual,bank,128.9,4.0,10,10,6fa141edea20d43c
+TX-0484,2025-11-04,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,334.46,actual,bank,85.6,4.0,0,0,1736c5ceae1eba67
+TX-0485,2025-11-05,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,373.72,actual,bank,89.1,4.0,0,0,a10f96a225ded040
+TX-0486,2025-11-05,Monthly lease & utilities (Nov 2025),Rent,expense,,-679.5,actual,bank,388.0,4.0,0,0,a949e7759c0c2f00
+TX-0487,2025-11-06,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,376.31,actual,bank,89.7,4.0,0,0,dcff3809bd94bdfa
+TX-0488,2025-11-06,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-893.46,actual,bank,205.3,4.0,10,11,f0d3f0cfd53e232b
+TX-0489,2025-11-07,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,575.52,actual,bank,125.9,4.0,0,0,a523d8dc341f4405
+TX-0490,2025-11-08,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,810.26,actual,bank,153.7,4.0,0,0,14a529f133bcc9f5
+TX-0491,2025-11-09,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,17.5,3.99,0,0,6e6b2f9a8b68ade1
+TX-0492,2025-11-09,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,f6698c1b4ea3c07a
+TX-0493,2025-11-09,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,e7a8d0cbdaa05db0
+TX-0494,2025-11-10,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,244.75,actual,bank,71.2,4.0,0,0,472f10b21c88c84c
+TX-0495,2025-11-10,Monthly payroll (Nov 2025),Payroll,expense,,-732.4,actual,bank,650.3,4.0,0,0,9bfe837f45df1a4f
+TX-0496,2025-11-11,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,265.73,actual,bank,81.7,4.0,0,0,a46cc553205d7700
+TX-0497,2025-11-12,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,281.81,actual,bank,79.8,4.0,0,0,8761596d4a623308
+TX-0498,2025-11-12,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-607.89,actual,bank,131.3,4.0,10,12,75d1fc828277ef43
+TX-0499,2025-11-13,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,356.3,actual,bank,87.3,4.0,0,0,1be576828a2504f6
+TX-0500,2025-11-14,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,753.16,actual,bank,142.6,4.0,0,0,60a97b89a05c878b
+TX-0501,2025-11-15,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,808.37,actual,bank,155.8,4.0,0,0,1defd4ac8635b85f
+TX-0502,2025-11-15,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-997.29,actual,bank,241.4,4.0,10,10,f617de8a0ec67963
+TX-0503,2025-11-15,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-836.73,actual,bank,191.6,4.0,10,10,8447a1d177ee84a5
+TX-0504,2025-11-16,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.4,3.99,0,0,8f30b46ff4f46269
+TX-0505,2025-11-17,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,314.58,actual,bank,91.1,4.0,0,0,3476ae238b89759f
+TX-0506,2025-11-18,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,294.13,actual,bank,88.9,4.0,0,0,e7347a2cf12baf38
+TX-0507,2025-11-18,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-834.59,actual,bank,192.9,4.0,10,10,c4192586d9ed733c
+TX-0508,2025-11-19,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,346.65,actual,bank,88.9,4.0,0,0,a8a5a12e6e70c8bb
+TX-0509,2025-11-20,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,344.68,actual,bank,83.4,4.0,0,0,b6abf9572f4f17b6
+TX-0510,2025-11-21,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,691.11,actual,bank,143.1,4.0,0,0,d04066115bdec0f2
+TX-0511,2025-11-21,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-599.12,actual,bank,162.6,4.0,10,10,781a9e0867a8aaa7
+TX-0512,2025-11-21,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-721.06,actual,bank,165.0,4.0,10,10,c421dddf9b109899
+TX-0513,2025-11-22,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,999.09,actual,bank,172.2,4.0,0,0,12ba9d74e0d7e1b6
+TX-0514,2025-11-23,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,17.2,4.0,0,0,45af034f42e2ef5d
+TX-0515,2025-11-24,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,320.66,actual,bank,84.6,4.0,0,0,09ae7eb41dfff99a
+TX-0516,2025-11-24,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-691.29,actual,bank,134.1,4.0,10,10,d3a322fb08eeeddd
+TX-0517,2025-11-25,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,321.67,actual,bank,88.0,4.0,0,0,67c84bd3deb25f76
+TX-0518,2025-11-26,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,344.08,actual,bank,88.2,4.0,0,0,4d97960006872779
+TX-0519,2025-11-27,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,394.96,actual,bank,89.5,4.0,0,0,e50b06622d63e8a7
+TX-0520,2025-11-27,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-841.1,actual,bank,210.1,4.0,10,11,f441d9b643948bed
+TX-0521,2025-11-27,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-817.12,actual,bank,226.9,4.0,10,11,c4048fdb5e217b72
+TX-0522,2025-11-28,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,701.65,actual,bank,144.6,4.0,0,0,1477f4f21f865f7f
+TX-0523,2025-11-29,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,673.17,actual,bank,142.6,4.0,0,0,8ea39cccd4ecc0e9
+TX-0524,2025-11-30,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,18.5,4.01,0,0,0ae3af4735bfd379
+TX-0525,2025-11-30,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,0d4cc1da6680c896
+TX-0526,2025-12-01,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,251.11,actual,bank,82.0,4.0,0,0,6d34b590ed8e6687
+TX-0527,2025-12-02,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,309.82,actual,bank,76.3,4.0,0,0,0b68d464fccbc0db
+TX-0528,2025-12-03,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,355.32,actual,bank,94.9,4.0,0,0,ca1d8347dc7af67b
+TX-0529,2025-12-03,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-685.72,actual,bank,163.4,4.0,10,12,66702ba637e6bfb7
+TX-0530,2025-12-03,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-583.93,actual,bank,141.5,4.0,10,12,3668742841262c15
+TX-0531,2025-12-04,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,377.92,actual,bank,81.5,4.0,0,0,0e841d98d0f0ab60
+TX-0532,2025-12-05,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,754.03,actual,bank,153.8,4.0,0,0,f6c5bc8efbd27ef9
+TX-0533,2025-12-05,Monthly lease & utilities (Dec 2025),Rent,expense,,-724.8,actual,bank,388.0,4.0,0,0,df748d9855f14593
+TX-0534,2025-12-06,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,751.75,actual,bank,133.4,4.0,0,0,51699d7fd9a2651b
+TX-0535,2025-12-06,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-807.83,actual,bank,227.4,4.0,10,10,31d209b77a02a249
+TX-0536,2025-12-07,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,18.9,4.0,0,0,32b7ca966e987232
+TX-0537,2025-12-08,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,235.76,actual,bank,74.5,4.0,0,0,ea137569afa919f4
+TX-0538,2025-12-09,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,366.36,actual,bank,88.9,4.0,0,0,28882684334dac75
+TX-0539,2025-12-09,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-945.52,actual,bank,226.7,4.0,10,10,356aec49e26814ac
+TX-0540,2025-12-09,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-830.5,actual,bank,230.0,4.0,10,10,9b8249235e2d3b41
+TX-0541,2025-12-10,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,384.43,actual,bank,95.0,4.0,0,0,f09c999d86e01979
+TX-0542,2025-12-10,Monthly payroll (Dec 2025),Payroll,expense,,-675.07,actual,bank,650.3,4.0,0,0,4685f53a2ab4c7ca
+TX-0543,2025-12-11,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,413.83,actual,bank,99.7,4.0,0,0,5d97b058f2048d16
+TX-0544,2025-12-12,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,811.93,actual,bank,150.5,4.0,0,0,a2e30bf5242cb3de
+TX-0545,2025-12-12,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-724.61,actual,bank,129.4,4.0,10,10,a22a9066026ad5a8
+TX-0546,2025-12-13,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,905.05,actual,bank,169.1,4.0,0,0,56f64858de8dc0a2
+TX-0547,2025-12-14,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,18.3,3.99,0,0,73e2d5307fd4467d
+TX-0548,2025-12-15,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,232.1,actual,bank,73.6,4.0,0,0,fafa885fb1ed430e
+TX-0549,2025-12-15,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-709.9,actual,bank,164.6,4.0,10,11,0129d1d3c03a8088
+TX-0550,2025-12-15,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-669.8,actual,bank,162.9,4.0,10,11,27969a1ad6dd3346
+TX-0551,2025-12-16,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,312.74,actual,bank,88.5,4.0,0,0,b9c94fec9eb7667b
+TX-0552,2025-12-17,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,322.58,actual,bank,76.6,4.0,0,0,c83e1c2657278545
+TX-0553,2025-12-18,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,370.94,actual,bank,96.1,4.0,0,0,1d10448722a1d0ad
+TX-0554,2025-12-18,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-901.56,actual,bank,231.0,4.0,10,11,b689ac16b6762c5f
+TX-0555,2025-12-19,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,668.18,actual,bank,138.2,4.0,0,0,0b589b7349dceac5
+TX-0556,2025-12-20,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,845.95,actual,bank,154.9,4.0,0,0,12dc0d893980a50b
+TX-0557,2025-12-20,Quarterly tax & insurance (Dec 2025),Tax,expense,,-884.7,actual,bank,174.9,4.0,0,2,5aa8a9805156b61c
+TX-0558,2025-12-21,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,17.9,4.0,0,0,14695e9a26358a3d
+TX-0559,2025-12-21,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,9544eca935327030
+TX-0560,2025-12-21,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,727c55dbb8a54a4c
+TX-0561,2025-12-22,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,246.18,actual,bank,74.2,4.0,0,0,24f8144aecd673b6
+TX-0562,2025-12-23,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,273.12,actual,bank,83.5,4.0,0,0,20d6b2aacd4f6ec0
+TX-0563,2025-12-24,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,411.17,actual,bank,97.5,4.0,0,0,0f19888e57c3257c
+TX-0564,2025-12-24,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-685.93,actual,bank,133.8,4.0,10,12,5434193beaf76e0c
+TX-0565,2025-12-25,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,361.78,actual,bank,96.0,4.0,0,0,7642f358b1e09caa
+TX-0566,2025-12-26,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,694.8,actual,bank,144.7,4.0,0,0,907ff884edb24ac5
+TX-0567,2025-12-27,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,716.07,actual,bank,150.6,4.0,0,0,39963f9117f24c83
+TX-0568,2025-12-27,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-969.24,actual,bank,227.5,4.0,10,10,1946a039d35afe8e
+TX-0569,2025-12-27,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-941.55,actual,bank,181.7,4.0,10,10,3e9c980d28191316
+TX-0570,2025-12-28,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,18.7,4.01,0,0,e6d69a8ee0c9de76
+TX-0571,2025-12-29,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,267.07,actual,bank,73.6,4.0,0,0,faeae1cb6c3ffa10
+TX-0572,2025-12-30,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,292.57,actual,bank,72.1,4.0,0,0,f8676af781527aa1
+TX-0573,2025-12-30,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-896.94,actual,bank,242.5,4.0,10,10,943da48c9af9eb6a
+TX-0574,2025-12-31,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,276.19,actual,bank,79.2,4.0,0,0,4260530a5df0a0eb
+TX-0575,2026-01-01,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,360.89,actual,bank,90.2,4.0,0,0,11b53ab52466c4f3
+TX-0576,2026-01-02,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,623.75,actual,bank,122.3,4.0,0,0,114540dbab4a35a4
+TX-0577,2026-01-02,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-692.46,actual,bank,141.4,4.0,10,10,93a58e381fbdd271
+TX-0578,2026-01-02,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-621.2,actual,bank,156.4,4.0,10,10,46f2c65647f3aa38
+TX-0579,2026-01-03,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,766.0,actual,bank,149.7,4.0,0,0,de2351d580f7dfea
+TX-0580,2026-01-04,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,15.2,3.99,0,0,96cdd1b0503783e8
+TX-0581,2026-01-05,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,206.55,actual,bank,66.5,4.0,0,0,f64113436547467c
+TX-0582,2026-01-05,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-605.2,actual,bank,163.9,4.0,10,10,b483b786ce08e4cb
+TX-0583,2026-01-05,Monthly lease & utilities (Jan 2026),Rent,expense,,-566.97,actual,bank,398.9,4.0,0,0,34e9efc3b2895f67
+TX-0584,2026-01-06,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,283.91,actual,bank,84.5,4.0,0,0,184ed0fd3be9f58b
+TX-0585,2026-01-07,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,328.55,actual,bank,79.5,4.0,0,0,79019f756cfe725a
+TX-0586,2026-01-08,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,344.5,actual,bank,78.4,4.0,0,0,4b71771ea59116b5
+TX-0587,2026-01-08,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-826.19,actual,bank,200.5,4.0,10,11,2b2b0f08994b1ebe
+TX-0588,2026-01-08,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-1021.83,actual,bank,218.9,4.0,10,11,502e7f1d68279b40
+TX-0589,2026-01-09,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,697.78,actual,bank,129.4,4.0,0,0,39184585005c38f6
+TX-0590,2026-01-10,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,611.61,actual,bank,129.0,4.0,0,0,df32feaba41678dc
+TX-0591,2026-01-10,Monthly payroll (Jan 2026),Payroll,expense,,-936.53,actual,bank,669.4,4.0,0,2,89c00dd238277fbd
+TX-0592,2026-01-11,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,14.4,3.99,0,0,f4a9f1ffb352e4c3
+TX-0593,2026-01-11,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,d231712c3baabe4c
+TX-0594,2026-01-12,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,186.6,actual,bank,60.3,4.0,0,0,80b12a522cbabe54
+TX-0595,2026-01-13,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,329.14,actual,bank,81.2,4.0,0,0,3c287139c0c93332
+TX-0596,2026-01-14,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,310.27,actual,bank,80.4,4.0,0,0,419c16e3bf275579
+TX-0597,2026-01-14,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-626.23,actual,bank,142.8,4.0,10,12,bb9b4a6cbdd2c878
+TX-0598,2026-01-14,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-731.68,actual,bank,151.3,4.0,10,12,858b73cd86c80708
+TX-0599,2026-01-15,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,316.76,actual,bank,76.7,4.0,0,0,6cacbdd0a9bf9397
+TX-0600,2026-01-16,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,626.46,actual,bank,135.9,4.0,0,0,ac2a9203a94f4725
+TX-0601,2026-01-17,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,717.63,actual,bank,146.7,4.0,0,0,06532a1ce8073ce3
+TX-0602,2026-01-17,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-793.66,actual,bank,239.7,4.0,10,10,9eac3c6f51d17fe6
+TX-0603,2026-01-18,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,16.6,4.0,0,0,46287bd2814113bd
+TX-0604,2026-01-19,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,277.1,actual,bank,76.8,4.0,0,0,5d86a4af0ff68e21
+TX-0605,2026-01-20,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,227.94,actual,bank,69.6,4.0,0,0,7d2b03a185c55141
+TX-0606,2026-01-20,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-857.95,actual,bank,210.0,4.0,10,10,a7a4c09f8fcfd194
+TX-0607,2026-01-20,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-882.47,actual,bank,192.7,4.0,10,10,ad89864fa9f0e515
+TX-0608,2026-01-21,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,313.22,actual,bank,75.5,4.0,0,0,48d9d5ff0d82e252
+TX-0609,2026-01-22,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,404.34,actual,bank,96.3,4.0,0,0,0542ae6d77d3ed6e
+TX-0610,2026-01-23,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,586.9,actual,bank,130.2,4.0,0,0,74641d332c48dac6
+TX-0611,2026-01-23,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-602.64,actual,bank,141.4,4.0,10,10,bca5575f5584507b
+TX-0612,2026-01-24,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,762.8,actual,bank,154.5,4.0,0,0,c9905ca0c2583710
+TX-0613,2026-01-25,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,14.7,3.99,0,0,1cc45b5bb9101fa0
+TX-0614,2026-01-26,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,273.57,actual,bank,74.4,4.0,0,0,eedd17c672a3a0d0
+TX-0615,2026-01-26,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-705.94,actual,bank,142.1,4.0,10,10,77e491e817741c34
+TX-0616,2026-01-26,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-606.14,actual,bank,130.5,4.0,10,10,822055797e2d5bce
+TX-0617,2026-01-27,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,297.33,actual,bank,79.0,4.0,0,0,dcf0095e4a1f49d6
+TX-0618,2026-01-28,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,278.81,actual,bank,67.3,4.0,0,0,249cfcfe2d85bc3f
+TX-0619,2026-01-29,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,355.78,actual,bank,83.9,4.0,0,0,1d6b352527c9e05a
+TX-0620,2026-01-29,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-899.47,actual,bank,190.6,4.0,10,11,15bcdd022246cb88
+TX-0621,2026-01-30,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,605.72,actual,bank,138.8,4.0,0,0,0f9c17c2b51af0ee
+TX-0622,2026-01-31,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,656.4,actual,bank,118.3,4.0,0,0,4ad9b90227e2e6f9
+TX-0623,2026-02-01,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,15.4,3.99,0,0,378bf30ae7600837
+TX-0624,2026-02-01,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,629a922b31ec5e5d
+TX-0625,2026-02-01,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,0036a890ae651a4d
+TX-0626,2026-02-02,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,258.49,actual,bank,80.6,4.0,0,0,741813cd90b001f4
+TX-0627,2026-02-03,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,248.17,actual,bank,69.3,4.0,0,0,4d830386151e026f
+TX-0628,2026-02-04,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,351.12,actual,bank,80.1,4.0,0,0,7d7de9c502310457
+TX-0629,2026-02-04,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-734.27,actual,bank,154.9,4.0,10,12,10b8c218fce40c82
+TX-0630,2026-02-05,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,332.96,actual,bank,77.1,4.0,0,0,4bfbc4cae90a0853
+TX-0631,2026-02-05,Monthly lease & utilities (Feb 2026),Rent,expense,,-900.67,actual,bank,398.9,4.0,0,0,51d0a0512ce352c9
+TX-0632,2026-02-06,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,541.52,actual,bank,121.8,4.0,0,0,66233111d5bb7b29
+TX-0633,2026-02-07,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,770.14,actual,bank,158.2,4.0,0,0,6fe587d0584bf6fd
+TX-0634,2026-02-07,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-836.36,actual,bank,241.0,4.0,10,10,852be1f131bcbfb1
+TX-0635,2026-02-07,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-927.04,actual,bank,195.7,4.0,10,10,25e6465bb3be813f
+TX-0636,2026-02-08,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,15.9,4.01,0,0,571ab099a5e242f0
+TX-0637,2026-02-09,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,242.49,actual,bank,64.7,4.0,0,0,75452ff592279cbb
+TX-0638,2026-02-10,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,306.33,actual,bank,77.5,4.0,0,0,d4314cfda4e17783
+TX-0639,2026-02-10,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-993.31,actual,bank,186.5,4.0,10,10,20cc88665a2309d1
+TX-0640,2026-02-10,Monthly payroll (Feb 2026),Payroll,expense,,-866.35,actual,bank,669.4,4.0,0,0,5f6cec05e300e6d0
+TX-0641,2026-02-11,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,291.6,actual,bank,84.1,4.0,0,0,80a7f8a4f62cc8a3
+TX-0642,2026-02-12,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,345.31,actual,bank,81.0,4.0,0,0,d94204ecb15a4435
+TX-0643,2026-02-13,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,601.32,actual,bank,132.8,4.0,0,0,f5e2400bec1e6c32
+TX-0644,2026-02-13,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-571.8,actual,bank,163.6,4.0,10,10,89aab4a16898fe3d
+TX-0645,2026-02-13,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-634.58,actual,bank,137.0,4.0,10,10,758faea8ba034fb7
+TX-0646,2026-02-14,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,622.03,actual,bank,125.3,4.0,0,0,1ae6453e86755a05
+TX-0647,2026-02-15,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,17.9,4.01,0,0,e983acb7efa7cb2b
+TX-0648,2026-02-16,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,222.49,actual,bank,70.6,4.0,0,0,e60968a3bda6b027
+TX-0649,2026-02-16,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-704.18,actual,bank,133.7,4.0,10,10,6ca29a060ab39165
+TX-0650,2026-02-17,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,301.79,actual,bank,78.5,4.0,0,0,00bbe4d684fba85e
+TX-0651,2026-02-18,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,230.45,actual,bank,66.1,4.0,0,0,31ae2f08c45f8284
+TX-0652,2026-02-19,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,332.54,actual,bank,89.2,4.0,0,0,baf8736b062413a5
+TX-0653,2026-02-19,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-815.41,actual,bank,192.0,4.0,10,11,67c3ec222f3a21e2
+TX-0654,2026-02-19,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-853.14,actual,bank,213.4,4.0,10,11,828ef52a795dc0d7
+TX-0655,2026-02-20,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,542.06,actual,bank,117.0,4.0,0,0,0a2d43aba62cd82f
+TX-0656,2026-02-21,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,594.17,actual,bank,124.7,4.0,0,0,5235b232e39cc04e
+TX-0657,2026-02-22,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,14.1,4.0,0,0,5ffeca5e8c630fc8
+TX-0658,2026-02-22,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,55209d5e5737e5a2
+TX-0659,2026-02-23,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,286.06,actual,bank,79.0,4.0,0,0,3b5f219d61687ad3
+TX-0660,2026-02-24,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,249.9,actual,bank,66.9,4.0,0,0,8422768c4f13e857
+TX-0661,2026-02-25,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,364.87,actual,bank,88.1,4.0,0,0,6eec4a66544c9eaa
+TX-0662,2026-02-25,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-593.9,actual,bank,145.4,4.0,10,12,e4bf474b5e1ed566
+TX-0663,2026-02-25,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-722.13,actual,bank,136.2,4.0,10,12,1c8601dadbfe4c77
+TX-0664,2026-02-26,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,297.74,actual,bank,80.3,4.0,0,0,7ef784de5ebc1298
+TX-0665,2026-02-27,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,515.94,actual,bank,112.8,4.0,0,0,129dfec578db0097
+TX-0666,2026-02-28,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,667.41,actual,bank,125.8,4.0,0,0,9a85d937fcdbd915
+TX-0667,2026-02-28,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-988.07,actual,bank,183.1,4.0,10,10,48e3756b5ceabd76
+TX-0668,2026-03-01,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,13.2,4.01,0,0,29b5a9266f8b4a5d
+TX-0669,2026-03-02,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,251.89,actual,bank,72.5,4.0,0,0,aee8cc39bf10a671
+TX-0670,2026-03-03,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,297.97,actual,bank,84.4,4.0,0,0,5b6e61e7afc14c29
+TX-0671,2026-03-03,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-811.18,actual,bank,210.8,4.0,10,10,4c405c2f43809a4e
+TX-0672,2026-03-03,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-808.4,actual,bank,241.2,4.0,10,10,022b8e2cc99b2f8d
+TX-0673,2026-03-04,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,263.92,actual,bank,71.6,4.0,0,0,4401e7952f5e131e
+TX-0674,2026-03-05,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,418.78,actual,bank,91.8,4.0,0,0,d01a20f53b946045
+TX-0675,2026-03-05,Monthly lease & utilities (Mar 2026),Rent,expense,,-834.7,actual,bank,398.9,4.0,0,0,8c9ea49c3f9e06e7
+TX-0676,2026-03-06,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,538.89,actual,bank,109.0,4.0,0,0,54c0a5bcf09103db
+TX-0677,2026-03-06,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-696.85,actual,bank,146.6,4.0,10,10,6eebb32c4c4ed5e6
+TX-0678,2026-03-07,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,843.87,actual,bank,147.3,4.0,0,0,5f7b15395abd7a45
+TX-0679,2026-03-08,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,17.5,4.01,0,0,90fb7f6a4b35ecac
+TX-0680,2026-03-09,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,261.51,actual,bank,71.7,4.0,0,0,587f3bc1948e5f59
+TX-0681,2026-03-09,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-573.89,actual,bank,129.6,4.0,10,10,f921d5635bd6d7d8
+TX-0682,2026-03-09,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-660.78,actual,bank,135.9,4.0,10,10,e84bda71a5360505
+TX-0683,2026-03-10,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,259.58,actual,bank,78.7,4.0,0,0,0164d8de68f2c14f
+TX-0684,2026-03-10,Monthly payroll (Mar 2026),Payroll,expense,,-954.49,actual,bank,669.4,4.0,0,0,3031b74188884f94
+TX-0685,2026-03-11,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,340.39,actual,bank,90.1,4.0,0,0,9ec0521e25605b03
+TX-0686,2026-03-12,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,294.33,actual,bank,71.8,4.0,0,0,68062dd9315e707d
+TX-0687,2026-03-12,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-1008.53,actual,bank,228.9,4.0,10,11,d76543d07288d246
+TX-0688,2026-03-13,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,531.39,actual,bank,121.6,4.0,0,0,12ec739f4a732527
+TX-0689,2026-03-14,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,699.55,actual,bank,120.1,4.0,0,0,bac3f56e7c8cdb0b
+TX-0690,2026-03-15,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,15.3,4.01,0,0,9f0a0a32772bac00
+TX-0691,2026-03-15,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,967ba2df5255df68
+TX-0692,2026-03-15,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,c9fd9c74889525a1
+TX-0693,2026-03-16,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,236.87,actual,bank,77.8,4.0,0,0,5452742f67d5c6f5
+TX-0694,2026-03-17,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,283.74,actual,bank,73.7,4.0,0,0,ae99dac67a2ee44a
+TX-0695,2026-03-18,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,324.51,actual,bank,86.2,4.0,0,0,5d695e14a66e6e3d
+TX-0696,2026-03-18,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-733.95,actual,bank,163.4,4.0,10,12,cc05cc7fa928cf64
+TX-0697,2026-03-19,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,346.85,actual,bank,80.7,4.0,0,0,7348538b1156e0f3
+TX-0698,2026-03-20,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,675.3,actual,bank,133.1,4.0,0,0,fe3d0ee55eecfc64
+TX-0699,2026-03-20,Quarterly tax & insurance (Mar 2026),Tax,expense,,-636.86,actual,bank,174.9,4.0,0,0,cde1b3de4bbb3c70
+TX-0700,2026-03-21,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,771.82,actual,bank,131.3,4.0,0,0,dad5a372c2bfbf4f
+TX-0701,2026-03-21,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-992.28,actual,bank,242.8,4.0,10,10,5e1f9e639698eba6
+TX-0702,2026-03-21,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-1026.02,actual,bank,242.7,4.0,10,10,d9f0de330c1b42dd
+TX-0703,2026-03-22,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,13.9,4.0,0,0,e21bcf492289491e
+TX-0704,2026-03-23,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,258.82,actual,bank,73.6,4.0,0,0,47a1d8e7b4982047
+TX-0705,2026-03-24,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,355.54,actual,bank,87.0,4.0,0,0,d6952dcc0c54394c
+TX-0706,2026-03-24,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-1027.33,actual,bank,240.8,4.0,10,10,79b5faa5afb315e0
+TX-0707,2026-03-25,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,291.78,actual,bank,77.7,4.0,0,0,5182b0da72959237
+TX-0708,2026-03-26,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,302.18,actual,bank,75.0,4.0,0,0,42e4b6cfba982580
+TX-0709,2026-03-27,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,637.61,actual,bank,124.3,4.0,0,0,9f0602bf67c06789
+TX-0710,2026-03-27,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-711.65,actual,bank,127.9,4.0,10,11,c9e22748db537372
+TX-0711,2026-03-27,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-669.93,actual,bank,130.8,4.0,10,11,b9403584a5b14d90
+TX-0712,2026-03-28,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,663.19,actual,bank,121.4,4.0,0,0,63c34d2adb474017
+TX-0713,2026-03-29,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,17.2,4.01,0,0,80afb2bbb6be0ed9
+TX-0714,2026-03-30,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,262.91,actual,bank,70.0,4.0,0,0,7e45aa791d3c0646
+TX-0715,2026-03-30,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-576.86,actual,bank,138.2,4.0,10,10,e0d0e8f1e903a40a
+TX-0716,2026-03-31,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,281.31,actual,bank,68.6,4.0,0,0,8b0fbca8b78ca70a
+TX-0717,2026-04-01,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,326.7,actual,bank,74.5,4.0,0,0,8c1d79f6ee7e27e9
+TX-0718,2026-04-02,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,324.9,actual,bank,73.9,4.0,0,0,5fbae0dca893a485
+TX-0719,2026-04-02,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-916.06,actual,bank,215.4,4.0,10,11,0a2026b66d1d433e
+TX-0720,2026-04-02,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-779.07,actual,bank,186.4,4.0,10,11,d3d8f4a1509a2d53
+TX-0721,2026-04-03,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,763.84,actual,bank,145.0,4.0,0,0,1279b102c342da61
+TX-0722,2026-04-04,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,750.55,actual,bank,129.7,4.0,0,0,2654b5799d25c2d1
+TX-0723,2026-04-05,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,16.2,4.01,0,0,9a7cfc7d23f31373
+TX-0724,2026-04-05,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,ec2548a817a832f5
+TX-0725,2026-04-05,Monthly lease & utilities (Apr 2026),Rent,expense,,-0.0,actual,bank,398.9,4.0,0,2,1075d2f395459c2d
+TX-0726,2026-04-06,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,280.61,actual,bank,75.2,4.0,0,0,a1eba9b049a2a986
+TX-0727,2026-04-07,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,268.4,actual,bank,72.0,4.0,0,0,5d26c880916b5ebc
+TX-0728,2026-04-08,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,270.67,actual,bank,72.1,4.0,0,0,b7c22ff5345b60a2
+TX-0729,2026-04-08,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-702.94,actual,bank,162.0,4.0,10,12,a72a91e1ecc67ecc
+TX-0730,2026-04-08,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-592.43,actual,bank,151.9,4.0,10,12,c11d409ad623ce48
+TX-0731,2026-04-09,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,407.28,actual,bank,96.5,4.0,0,0,b0595c78c309e4f7
+TX-0732,2026-04-10,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,533.8,actual,bank,119.1,4.0,0,0,5a894680c31a5042
+TX-0733,2026-04-10,Monthly payroll (Apr 2026),Payroll,expense,,-644.55,actual,bank,669.4,4.0,0,0,4c9add014d3cd5d4
+TX-0734,2026-04-11,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,843.0,actual,bank,143.4,4.0,0,0,8abef87ab265957c
+TX-0735,2026-04-11,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-809.65,actual,bank,190.7,4.0,10,10,d15b222ed10ee09d
+TX-0736,2026-04-12,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,15.3,4.0,0,0,2b751b7080e9efbb
+TX-0737,2026-04-13,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,234.72,actual,bank,71.9,4.0,0,0,a97d19f05c459294
+TX-0738,2026-04-14,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,286.4,actual,bank,85.5,4.0,0,0,3926a58eb5988cc5
+TX-0739,2026-04-14,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-980.09,actual,bank,196.3,4.0,10,10,f9f2dae4fca71916
+TX-0740,2026-04-14,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-889.02,actual,bank,190.4,4.0,10,10,991b161cd3f39417
+TX-0741,2026-04-15,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,290.43,actual,bank,68.7,4.0,0,0,cee2e40a9df1fe97
+TX-0742,2026-04-16,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,370.57,actual,bank,83.4,4.0,0,0,abca7504a54d5317
+TX-0743,2026-04-17,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,692.3,actual,bank,131.0,4.0,0,0,14bff3ff858423bd
+TX-0744,2026-04-17,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-627.46,actual,bank,162.3,4.0,10,10,b2aab0af33be7479
+TX-0745,2026-04-18,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,782.46,actual,bank,134.5,4.0,0,0,3b4f17db4e6940d1
+TX-0746,2026-04-19,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,14.2,4.01,0,0,1549bc2d353687f9
+TX-0747,2026-04-20,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,209.76,actual,bank,60.2,4.0,0,0,c69bc6509362656b
+TX-0748,2026-04-20,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-567.5,actual,bank,150.5,4.0,10,10,d1c5e415249d6e83
+TX-0749,2026-04-20,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-684.93,actual,bank,157.1,4.0,10,10,054af7644756bee4
+TX-0750,2026-04-21,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,269.06,actual,bank,69.8,4.0,0,0,17c62a836f210099
+TX-0751,2026-04-22,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,331.61,actual,bank,78.0,4.0,0,0,9cf1b5d7bc447ad2
+TX-0752,2026-04-23,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,300.1,actual,bank,77.8,4.0,0,0,b7f0a9c032b66b13
+TX-0753,2026-04-23,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-784.02,actual,bank,199.0,4.0,10,11,5064c79413b32e62
+TX-0754,2026-04-24,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,604.86,actual,bank,132.5,4.0,0,0,f78f1cf7914a9ed1
+TX-0755,2026-04-25,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,806.29,actual,bank,149.8,4.0,0,0,dfa7b1db7503d240
+TX-0756,2026-04-26,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,14.8,3.99,0,0,ec9d35ad4eaf15e6
+TX-0757,2026-04-26,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,7f2c2796d4342bb6
+TX-0758,2026-04-26,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,737a1dd7a9749e73
+TX-0759,2026-04-27,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,265.1,actual,bank,70.6,4.0,0,0,325d5c67a77b1174
+TX-0760,2026-04-28,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,230.86,actual,bank,65.4,4.0,0,0,2b5e64fee62ead91
+TX-0761,2026-04-29,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,280.21,actual,bank,79.7,4.0,0,0,66954c0fa3610d1e
+TX-0762,2026-04-29,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-612.32,actual,bank,141.1,4.0,10,12,5b14cfa40ef01b54
+TX-0763,2026-04-30,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,329.2,actual,bank,82.6,4.0,0,0,8b9c936d192f34c8
+TX-0764,2026-05-01,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,496.6,actual,bank,110.3,4.0,0,0,10b4f234d2ff6ed9
+TX-0765,2026-05-02,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,710.42,actual,bank,137.0,4.0,0,0,5c91edf1abd1c35f
+TX-0766,2026-05-02,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-984.57,actual,bank,206.0,4.0,10,10,b684ed447908cf12
+TX-0767,2026-05-02,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-893.38,actual,bank,228.6,4.0,10,10,7d8b2506d122ff88
+TX-0768,2026-05-03,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.1,3.99,0,0,8b32a57e3c786400
+TX-0769,2026-05-04,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,224.9,actual,bank,64.3,4.0,0,0,a94f69b445b2784c
+TX-0770,2026-05-05,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,279.32,actual,bank,78.0,4.0,0,0,4fe96926c4792e5d
+TX-0771,2026-05-05,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-850.41,actual,bank,229.3,4.0,10,10,9943b678b402aa7e
+TX-0772,2026-05-05,Monthly lease & utilities (May 2026),Rent,expense,,-992.34,actual,bank,398.9,4.0,0,0,3b45e598731e9918
+TX-0773,2026-05-06,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,276.51,actual,bank,75.4,4.0,0,0,a14635b5a1637d52
+TX-0774,2026-05-07,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,396.79,actual,bank,86.4,4.0,0,0,58e12788ff392595
+TX-0775,2026-05-08,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,751.75,actual,bank,137.9,4.0,0,0,4952b4d67311a7b9
+TX-0776,2026-05-08,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-599.16,actual,bank,166.2,4.0,10,10,d8e33d7822d82b69
+TX-0777,2026-05-08,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-736.96,actual,bank,130.1,4.0,10,10,e78ccbc7b85cb010
+TX-0778,2026-05-09,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,768.07,actual,bank,139.3,4.0,0,0,d8befcaf4463302c
+TX-0779,2026-05-10,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,14.9,3.99,0,0,62e73ca801789c10
+TX-0780,2026-05-10,Monthly payroll (May 2026),Payroll,expense,,-0.0,actual,bank,669.4,4.0,0,1,e2a4b20956cb31f8
+TX-0781,2026-05-11,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,239.18,actual,bank,69.9,4.0,0,0,94f7bbd1cd9bfe81
+TX-0782,2026-05-11,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-610.84,actual,bank,164.2,4.0,10,10,f843cb4aac6f2b31
+TX-0783,2026-05-12,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,285.11,actual,bank,73.9,4.0,0,0,0ecf96afd49a48da
+TX-0784,2026-05-13,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,310.52,actual,bank,79.8,4.0,0,0,2e57d36ae55ac836
+TX-0785,2026-05-14,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,312.41,actual,bank,80.8,4.0,0,0,4b61947d12837516
+TX-0786,2026-05-14,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-835.05,actual,bank,186.6,4.0,10,12,2bd118c6d0c89b76
+TX-0787,2026-05-14,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-1002.93,actual,bank,197.0,4.0,10,12,91472993d608b899
+TX-0788,2026-05-15,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,582.28,actual,bank,123.9,4.0,0,0,429dac8064822cdf
+TX-0789,2026-05-16,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,835.82,actual,bank,144.6,4.0,0,0,2c209b7aa666e163
+TX-0790,2026-05-17,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,15.8,4.0,0,0,d326582c0de60302
+TX-0791,2026-05-17,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,d727894bf273caaf
+TX-0792,2026-05-18,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,237.26,actual,bank,78.2,4.0,0,0,a99c39883c41512a
+TX-0793,2026-05-19,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,294.83,actual,bank,76.5,4.0,0,0,ef9ecfbfc68513fd
+TX-0794,2026-05-20,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,327.5,actual,bank,77.4,4.0,0,0,bb0658ac33a1c588
+TX-0795,2026-05-20,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-561.42,actual,bank,162.0,4.0,10,12,5478c84e918250db
+TX-0796,2026-05-20,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-718.03,actual,bank,132.7,4.0,10,12,88a44e69bc3bed8b
+TX-0797,2026-05-21,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,371.8,actual,bank,86.1,4.0,0,0,26b8f8803ccb314b
+TX-0798,2026-05-22,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,706.27,actual,bank,132.0,4.0,0,0,b19accb02b198b53
+TX-0799,2026-05-23,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,702.27,actual,bank,132.6,4.0,0,0,e96c661d409e1efe
+TX-0800,2026-05-23,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-917.73,actual,bank,206.5,4.0,10,10,ba66596bc51aaae5
+TX-0801,2026-05-24,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,17.4,3.99,0,0,7791010a31f24bd6
+TX-0802,2026-05-25,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,227.6,actual,bank,68.1,4.0,0,0,367f6fe46a2f33a2
+TX-0803,2026-05-26,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,271.65,actual,bank,69.0,4.0,0,0,605e891a523ba69b
+TX-0804,2026-05-26,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-979.89,actual,bank,208.8,4.0,10,10,ba34f779a396744e
+TX-0805,2026-05-26,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-883.05,actual,bank,195.8,4.0,10,10,2ad9d3c492304830
+TX-0806,2026-05-27,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,229.89,actual,bank,66.0,4.0,0,0,bc53c29d8d49d881
+TX-0807,2026-05-28,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,361.58,actual,bank,88.4,4.0,0,0,08fbdd9ed9f5fe74
+TX-0808,2026-05-29,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,557.33,actual,bank,118.1,4.0,0,0,474bcbe9c673eb44
+TX-0809,2026-05-29,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-604.09,actual,bank,156.0,4.0,10,10,34141887ec038955
+TX-0810,2026-05-30,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,604.42,actual,bank,126.3,4.0,0,0,cb50852f1328f2e6
+TX-0811,2026-05-31,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,14.8,4.01,0,0,ea76bd50ad68fa21
+TX-0812,2026-06-01,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,274.26,actual,bank,76.2,4.0,0,0,42033fc8a5c73d28
+TX-0813,2026-06-01,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-638.63,actual,bank,162.3,4.0,10,10,cc91523afc73e388
+TX-0814,2026-06-01,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-592.85,actual,bank,163.3,4.0,10,10,e72a93dc0bf57fb1
+TX-0815,2026-06-02,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,261.52,actual,bank,77.6,4.0,0,0,f57999d65896f43b
+TX-0816,2026-06-03,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,416.71,actual,bank,95.0,4.0,0,0,808cd78c0a94e01f
+TX-0817,2026-06-04,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,301.38,actual,bank,77.3,4.0,0,0,dbd71ef0c1fc5c06
+TX-0818,2026-06-04,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-785.64,actual,bank,201.8,4.0,10,11,54ababca9d3dfa07
+TX-0819,2026-06-05,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,822.01,actual,bank,153.7,4.0,0,0,9f777ba958eb9cb9
+TX-0820,2026-06-05,Monthly lease & utilities (Jun 2026),Rent,expense,,-619.87,actual,bank,398.9,4.0,0,0,b3fb1a2cdc3b7cd9
+TX-0821,2026-06-06,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,809.37,actual,bank,173.3,4.0,0,0,fe99da18c2a16517
+TX-0822,2026-06-07,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.2,3.99,0,0,d886b3b32d3a9149
+TX-0823,2026-06-07,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,9779018761c0ed50
+TX-0824,2026-06-07,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,5e13ee4684004b55
+TX-0825,2026-06-08,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,221.14,actual,bank,72.7,4.0,0,0,7a828ea1f8ce5453
+TX-0826,2026-06-09,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,314.47,actual,bank,89.9,4.0,0,0,77396f8a1acd36dc
+TX-0827,2026-06-10,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,328.8,actual,bank,78.1,4.0,0,0,fa763e380b29b931
+TX-0828,2026-06-10,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-673.64,actual,bank,135.7,4.0,10,12,7d25731c5f8f8447
+TX-0829,2026-06-10,Monthly payroll (Jun 2026),Payroll,expense,,-600.65,actual,bank,669.4,4.0,0,0,ee2ec25754498f70
+TX-0830,2026-06-11,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,395.26,actual,bank,91.7,4.0,0,0,a907d75f06f883e2
+TX-0831,2026-06-12,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,814.54,actual,bank,152.6,4.0,0,0,f6ac2e66b98db02b
+TX-0832,2026-06-13,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,908.59,actual,bank,172.6,4.0,0,0,397d9c50393b5773
+TX-0833,2026-06-13,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-803.57,actual,bank,190.5,4.0,10,10,c7b25b5eff05a74c
+TX-0834,2026-06-13,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-961.05,actual,bank,240.0,4.0,10,10,150f265d0d51985d
+TX-0835,2026-06-14,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,18.9,4.01,0,0,fc6526706086add5
+TX-0836,2026-06-15,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,221.27,actual,bank,72.4,4.0,0,0,25f110138bcdb2cc
+TX-0837,2026-06-16,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,325.94,actual,bank,88.0,4.0,0,0,45a952b8509c8b8b
+TX-0838,2026-06-16,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-780.24,actual,bank,236.7,4.0,10,10,c043d71264162f3f
+TX-0839,2026-06-17,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,420.42,actual,bank,97.5,4.0,0,0,47fc8b0bc9473255
+TX-0840,2026-06-18,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,414.21,actual,bank,88.3,4.0,0,0,97c2c74feb9f1b1a
+TX-0841,2026-06-19,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,783.97,actual,bank,151.5,4.0,0,0,fed961b53be4f1bf
+TX-0842,2026-06-19,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-714.59,actual,bank,159.0,4.0,10,10,76bc31b27c64f9bc
+TX-0843,2026-06-19,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-560.36,actual,bank,147.6,4.0,10,10,43b3a33f68c502ea
+TX-0844,2026-06-20,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,621.9,actual,bank,131.3,4.0,0,0,efea070213898cb8
+TX-0845,2026-06-20,Quarterly tax & insurance (Jun 2026),Tax,expense,,-835.78,actual,bank,174.9,4.0,0,2,0ffdd039cdb8f4b5
+TX-0846,2026-06-21,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,16.0,3.99,0,0,5717c17d637e192c
+TX-0847,2026-06-22,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,289.56,actual,bank,82.5,4.0,0,0,964674808a083f53
+TX-0848,2026-06-22,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-638.45,actual,bank,148.1,4.0,10,10,50e9d975c1b63580
+TX-0849,2026-06-23,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,278.34,actual,bank,74.1,4.0,0,0,cd690db99fa50f0f
+TX-0850,2026-06-24,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,352.84,actual,bank,81.9,4.0,0,0,4b342eb009124cbc
+TX-0851,2026-06-25,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,392.17,actual,bank,93.8,4.0,0,0,6d68465c9a2807a7
+TX-0852,2026-06-25,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-841.24,actual,bank,214.4,4.0,10,11,2df1eb9c39a48a27
+TX-0853,2026-06-25,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-909.08,actual,bank,207.9,4.0,10,11,948ec65d5a348e75
+TX-0854,2026-06-26,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,730.42,actual,bank,158.2,4.0,0,0,395927b4f2d5cf21
+TX-0855,2026-06-27,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,771.3,actual,bank,160.7,4.0,0,0,9740aa3ba9d16a98
+TX-0856,2026-06-28,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,17.9,4.01,0,0,5fa10f38da058083
+TX-0857,2026-06-28,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,2c5b830918d8d363
+TX-0858,2026-06-29,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,328.02,actual,bank,87.9,4.0,0,0,4bbbeffa136da8c6
+TX-0859,2026-06-30,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,309.0,actual,bank,79.6,4.0,0,0,54a726dc89f362d5
+TX-0860,2026-07-01,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,303.31,actual,bank,84.2,4.0,0,0,7c372da10860dc65
+TX-0861,2026-07-01,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-698.24,actual,bank,130.6,4.0,10,12,38d045793187f5e9
+TX-0862,2026-07-01,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-647.89,actual,bank,130.3,4.0,10,12,b19616d7c969cff4
+TX-0863,2026-07-02,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,395.52,actual,bank,91.6,4.0,0,0,940687f84edf4ea5
+TX-0864,2026-07-03,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,656.61,actual,bank,122.8,4.0,0,0,dcaeabf1ab0218ca
+TX-0865,2026-07-04,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,854.01,actual,bank,162.6,4.0,0,0,82301e397a8ecba8
+TX-0866,2026-07-04,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-894.92,actual,bank,240.8,4.0,10,11,51e364575db0502d
+TX-0867,2026-07-05,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,17.4,4.0,0,0,5a7dc41d4d1d686a
+TX-0868,2026-07-05,Monthly lease & utilities (Jul 2026),Rent,expense,,-0.0,actual,bank,398.9,4.0,0,1,74d16b9830ef195d
+TX-0869,2026-07-06,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,240.01,actual,bank,74.7,4.0,0,0,22346e6ee099b74f
+TX-0870,2026-07-07,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,292.19,actual,bank,76.5,4.0,0,0,0cd441425be30294
+TX-0871,2026-07-07,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-931.58,actual,bank,210.9,4.0,10,10,e254c18cdb74067a
+TX-0872,2026-07-07,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-859.24,actual,bank,240.8,4.0,10,10,e2c599b87a1fe67c
+TX-0873,2026-07-08,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,303.66,actual,bank,85.1,4.0,0,0,7fa0b781d84946ed
+TX-0874,2026-07-09,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,400.08,actual,bank,98.8,4.0,0,0,4cbf2b7b4ba2330e
+TX-0875,2026-07-10,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,705.84,actual,bank,129.7,4.0,0,0,743e556eca9b3325
+TX-0876,2026-07-10,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-633.04,actual,bank,132.0,4.0,10,10,1ca3c3445f8f61b4
+TX-0877,2026-07-10,Monthly payroll (Jul 2026),Payroll,expense,,-631.67,actual,bank,669.4,4.0,0,0,ccba19e7d07d0a8c
+TX-0878,2026-07-11,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,665.59,actual,bank,138.3,4.0,0,0,2fec7ef2b826f733
+TX-0879,2026-07-12,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,16.2,4.0,0,0,781e8c2c586adf0a
+TX-0880,2026-07-13,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,285.99,actual,bank,81.2,4.0,0,0,22a6d77ee37d9aa4
+TX-0881,2026-07-13,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-606.36,actual,bank,133.9,4.0,10,10,0ac824af54843494
+TX-0882,2026-07-13,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-655.21,actual,bank,135.9,4.0,10,10,4ceac9ffa2913dfb
+TX-0883,2026-07-14,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,279.38,actual,bank,81.6,4.0,0,0,67eda4b76992bc93
+TX-0884,2026-07-15,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,371.55,actual,bank,88.2,4.0,0,0,0934c32d55fcd2af
+TX-0885,2026-07-16,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,338.84,actual,bank,87.6,4.0,0,0,790d807a1801ab55
+TX-0886,2026-07-16,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-1026.99,actual,bank,182.1,4.0,10,11,de9a989744249b70
+TX-0887,2026-07-17,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,659.16,actual,bank,132.0,4.0,0,0,9ab4ac4b193196f2
+TX-0888,2026-07-18,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,800.74,actual,bank,170.6,4.0,0,0,69a1569d58f3981f
+TX-0889,2026-07-19,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,17.0,4.0,0,0,ba5795d924e1c72d
+TX-0890,2026-07-19,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,9f203526c29aacb2
+TX-0891,2026-07-19,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,89fd324039101a74
+TX-0892,2026-07-20,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,276.5,actual,bank,80.8,4.0,0,0,f349566c9f9dda8f
+TX-0893,2026-07-21,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,310.26,actual,bank,89.9,4.0,0,0,256ae6551948af37
+TX-0894,2026-07-22,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,321.58,actual,bank,89.9,4.0,0,0,831797d88a8b747f
+TX-0895,2026-07-22,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-670.87,actual,bank,130.0,4.0,10,12,a57fcec6c67761b7
+TX-0896,2026-07-23,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,311.58,actual,bank,83.4,4.0,0,0,f38ac92761edba7e
+TX-0897,2026-07-24,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,667.45,actual,bank,144.9,4.0,0,0,24692dd138bb1d56
+TX-0898,2026-07-25,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,877.87,actual,bank,153.6,4.0,0,0,ea1587c8889f5ca2
+TX-0899,2026-07-25,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-800.62,actual,bank,238.5,4.0,10,10,85633c996ed8b462
+TX-0900,2026-07-25,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-840.58,actual,bank,200.7,4.0,10,10,ea79f0221704c1ed
+TX-0901,2026-07-26,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.9,3.99,0,0,af23c712f57fb3d4
+TX-0902,2026-07-27,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,303.59,actual,bank,80.8,4.0,0,0,634e1d8530cd49c9
+TX-0903,2026-07-28,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,339.36,actual,bank,82.5,4.0,0,0,b735b9b6466cafa9
+TX-0904,2026-07-28,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-901.98,actual,bank,218.9,4.0,10,10,9c08721a78377386
+TX-0905,2026-07-29,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,388.41,actual,bank,97.4,4.0,0,0,232e88c6736d4527
+TX-0906,2026-07-30,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,369.21,actual,bank,96.8,4.0,0,0,ec270b71f7f5cf33
+TX-0907,2026-07-31,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,679.76,actual,bank,144.8,4.0,0,0,87a0e384fd61cfe2
+TX-0908,2026-07-31,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-578.68,actual,bank,145.2,4.0,10,10,0571fcd90e7fb733
+TX-0909,2026-07-31,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-674.84,actual,bank,142.4,4.0,10,10,eacd21d0b5ee7e8c
+TX-0910,2026-08-01,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,985.31,actual,bank,177.9,4.0,0,0,c6206fb39ed58286
+TX-0911,2026-08-02,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,17.3,4.0,0,0,002e0a8ff424e00c
+TX-0912,2026-08-03,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,308.43,actual,bank,87.6,4.0,0,0,45556872041d1b02
+TX-0913,2026-08-03,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-683.4,actual,bank,148.2,4.0,10,10,2f1b9ec49717e691
+TX-0914,2026-08-04,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,293.18,actual,bank,76.2,4.0,0,0,a31f46aeae349ee0
+TX-0915,2026-08-05,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,316.26,actual,bank,87.6,4.0,0,0,2d4e04eb55a306e8
+TX-0916,2026-08-05,Monthly lease & utilities (Aug 2026),Rent,expense,,-670.87,actual,bank,398.9,4.0,0,0,9abd02d80653a578
+TX-0917,2026-08-06,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,388.27,actual,bank,97.2,4.0,0,0,68dd11e9cda60ee6
+TX-0918,2026-08-06,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-915.3,actual,bank,243.1,4.0,10,11,5d80b8828917ec12
+TX-0919,2026-08-06,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-842.83,actual,bank,232.3,4.0,10,11,59bd81b44bf0b4ee
+TX-0920,2026-08-07,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,640.11,actual,bank,126.4,4.0,0,0,65a7169f62f8df6d
+TX-0921,2026-08-08,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,808.76,actual,bank,152.8,4.0,0,0,7b276eee7ac11860
+TX-0922,2026-08-09,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,18.0,4.0,0,0,cd776224d2ef4c9c
+TX-0923,2026-08-09,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,10,949df6f53021241a
+TX-0924,2026-08-10,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,246.61,actual,bank,79.8,4.0,0,0,d297247935da0c51
+TX-0925,2026-08-10,Monthly payroll (Aug 2026),Payroll,expense,,-625.15,actual,bank,669.4,4.0,0,0,8838e82e895fb4a4
+TX-0926,2026-08-11,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,319.29,actual,bank,79.1,4.0,0,0,358e2962bd29f990
+TX-0927,2026-08-12,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,280.3,actual,bank,80.6,4.0,0,0,7b7292d537276109
+TX-0928,2026-08-12,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-604.3,actual,bank,145.4,4.0,10,12,3c356e8b393e200e
+TX-0929,2026-08-12,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-646.85,actual,bank,131.5,4.0,10,12,ce7c3a6e8c18fdd7
+TX-0930,2026-08-13,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,381.51,actual,bank,85.7,4.0,0,0,bd9140c8a9742d96
+TX-0931,2026-08-14,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,610.92,actual,bank,131.8,4.0,0,0,16af24a6754d88d7
+TX-0932,2026-08-15,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,937.21,actual,bank,166.7,4.0,0,0,64b34fce3c54b66e
+TX-0933,2026-08-15,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-996.28,actual,bank,238.8,4.0,10,10,cbcbaf9b9f77f729
+TX-0934,2026-08-16,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,17.2,4.0,0,0,50788e5ded4be8ed
+TX-0935,2026-08-17,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,257.38,actual,bank,70.6,4.0,0,0,b095aa72f9c0bd58
+TX-0936,2026-08-18,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,318.27,actual,bank,84.1,4.0,0,0,cfcf4a628c3161d7
+TX-0937,2026-08-18,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-865.39,actual,bank,201.9,4.0,10,10,97378de7c7f11dfe
+TX-0938,2026-08-18,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-956.37,actual,bank,183.4,4.0,10,10,e70127ccef9e53b0
+TX-0939,2026-08-19,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,348.48,actual,bank,80.0,4.0,0,0,a2774cc2cc99c0cd
+TX-0940,2026-08-20,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,370.18,actual,bank,83.8,4.0,0,0,a43f731387e013ce
+TX-0941,2026-08-21,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,805.73,actual,bank,150.7,4.0,0,0,3e71b41748711448
+TX-0942,2026-08-21,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-634.73,actual,bank,139.8,4.0,10,10,0239f87ef973394c
+TX-0943,2026-08-22,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,846.12,actual,bank,166.1,4.0,0,0,17719fd01913dc49
+TX-0944,2026-08-23,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,18.8,4.0,0,0,6dd820606d317ed8
+TX-0945,2026-08-24,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,292.9,actual,bank,82.4,4.0,0,0,9b988b8fcecedf2d
+TX-0946,2026-08-24,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-642.76,actual,bank,159.8,4.0,10,10,ab5b2bcbef4d9fe2
+TX-0947,2026-08-24,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-727.1,actual,bank,152.2,4.0,10,10,a00b5985255486e9
+TX-0948,2026-08-25,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,267.23,actual,bank,78.1,4.0,0,0,5266a3d0a1ccc2b7
+TX-0949,2026-08-26,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,385.24,actual,bank,92.4,4.0,0,0,c31674b295472c35
+TX-0950,2026-08-27,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,445.78,actual,bank,105.0,4.0,0,0,09b55e600b5fc55c
+TX-0951,2026-08-27,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-845.6,actual,bank,228.0,4.0,10,11,1ad7b9b37a0b8ab8
+TX-0952,2026-08-28,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,784.23,actual,bank,146.1,4.0,0,0,f4e2094ff4327946
+TX-0953,2026-08-29,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,915.06,actual,bank,172.9,4.0,0,0,47995852ac55c14a
+TX-0954,2026-08-30,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,19.1,4.01,0,0,a6db34693289ecbe
+TX-0955,2026-08-30,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-0.0,actual,bank,0.0,0.0,10,10,28c5bd52a292f8f1
+TX-0956,2026-08-30,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,cafc6daa1a6f6049
+TX-0957,2026-08-31,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,270.89,actual,bank,83.5,4.0,0,0,dfc00a25bf45405f
+TX-0958,2026-09-01,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,245.5,actual,bank,69.2,4.0,0,0,8a5629d0bcb14929
+TX-0959,2026-09-02,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,309.57,actual,bank,77.9,4.0,0,0,a51dbf64778f96f0
+TX-0960,2026-09-02,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-718.85,actual,bank,159.7,4.0,10,12,7b23a4f4a235dc34
+TX-0961,2026-09-03,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,304.26,actual,bank,80.8,4.0,0,0,2588656f7f8bd405
+TX-0962,2026-09-04,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,645.12,actual,bank,134.2,4.0,0,0,b5a9f877b6756253
+TX-0963,2026-09-05,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,800.79,actual,bank,138.6,4.0,0,0,f56b4749a1237684
+TX-0964,2026-09-05,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-801.26,actual,bank,193.7,4.0,10,10,761ef256e365a8d3
+TX-0965,2026-09-05,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-965.15,actual,bank,239.0,4.0,10,10,230eea9ef3f70e85
+TX-0966,2026-09-05,Monthly lease & utilities (Sep 2026),Rent,expense,,-868.08,actual,bank,398.9,4.0,0,2,b09247521abc20a4
+TX-0967,2026-09-06,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,17.2,4.01,0,0,d589bb10d2a4efa4
+TX-0968,2026-09-07,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,312.43,actual,bank,83.2,4.0,0,0,53429efc2ea3f7d0
+TX-0969,2026-09-08,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,279.28,actual,bank,68.9,4.0,0,0,0588d0ca3894ab56
+TX-0970,2026-09-08,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-996.12,actual,bank,220.9,4.0,10,10,39fe36f1c8fdb3f4
+TX-0971,2026-09-09,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,302.27,actual,bank,85.2,4.0,0,0,e61eeba2418994e9
+TX-0972,2026-09-10,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,326.74,actual,bank,82.6,4.0,0,0,8e9a67c100bbd0dc
+TX-0973,2026-09-10,Monthly payroll (Sep 2026),Payroll,expense,,-799.86,actual,bank,669.4,4.0,0,0,12cb739944f425ff
+TX-0974,2026-09-11,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,633.74,actual,bank,122.8,4.0,0,0,bfcb1c1f468ad799
+TX-0975,2026-09-11,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-705.45,actual,bank,168.5,4.0,10,10,d3b5061d6352f0e3
+TX-0976,2026-09-11,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-708.88,actual,bank,137.1,4.0,10,10,5bf06cecd6fc8ed3
+TX-0977,2026-09-12,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,680.17,actual,bank,130.5,4.0,0,0,310a3ffe00c7cbdd
+TX-0978,2026-09-13,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,13.2,4.02,0,0,dcdd3c576e46fc5a
+TX-0979,2026-09-14,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,256.71,actual,bank,75.9,4.0,0,0,aa7e73244ea2e425
+TX-0980,2026-09-14,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-735.7,actual,bank,127.5,4.0,10,10,20e1951cc912a699
+TX-0981,2026-09-15,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,269.25,actual,bank,78.9,4.0,0,0,503d7dadfbd6c5d6
+TX-0982,2026-09-16,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,319.18,actual,bank,85.8,4.0,0,0,968e41c2944d4d00
+TX-0983,2026-09-17,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,359.78,actual,bank,84.5,4.0,0,0,d395cd52bce68ddd
+TX-0984,2026-09-17,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-960.92,actual,bank,209.4,4.0,10,11,27e4a3fc3cbd7c44
+TX-0985,2026-09-17,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-824.59,actual,bank,188.4,4.0,10,11,a8197fbabb2cb68c
+TX-0986,2026-09-18,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,728.71,actual,bank,136.6,4.0,0,0,5f8a1395c7777e9b
+TX-0987,2026-09-19,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,631.74,actual,bank,135.1,4.0,0,0,600f2e3867520394
+TX-0988,2026-09-20,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,17.1,4.0,0,0,bd4050ef174c6f57
+TX-0989,2026-09-20,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-0.0,actual,bank,0.0,0.0,10,10,d6a0908ee00ea957
+TX-0990,2026-09-20,Quarterly tax & insurance (Sep 2026),Tax,expense,,-0.0,actual,bank,174.9,4.0,0,1,ba85a2c442ae18d1
+TX-0991,2026-09-21,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,210.23,actual,bank,61.0,4.0,0,0,447e207d00ce1ff1
+TX-0992,2026-09-22,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,309.65,actual,bank,76.6,4.0,0,0,470a60f142c3f7f6
+TX-0993,2026-09-23,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,274.31,actual,bank,78.4,4.0,0,0,bd5ca024e75ce664
+TX-0994,2026-09-23,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-684.29,actual,bank,131.5,4.0,10,12,059c426a1c4a20f0
+TX-0995,2026-09-23,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-614.64,actual,bank,152.6,4.0,10,12,723f2e988c65fdd5
+TX-0996,2026-09-24,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,366.8,actual,bank,89.5,4.0,0,0,d88561a1494f39c2
+TX-0997,2026-09-25,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,726.95,actual,bank,141.8,4.0,0,0,22dc5933e0ca8a7a
+TX-0998,2026-09-26,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,578.33,actual,bank,117.9,4.0,0,0,b187200c97108f43
+TX-0999,2026-09-26,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-1025.46,actual,bank,205.2,4.0,10,10,776a0592e8134f74
+TX-1000,2026-09-27,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,14.9,4.0,0,0,8a018b2b6f2dbda6
+TX-1001,2026-09-28,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,210.91,actual,bank,65.9,4.0,0,0,c546c4770581ad29
+TX-1002,2026-09-29,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,241.64,actual,bank,65.2,4.0,0,0,0e2bffc42d3db60c
+TX-1003,2026-09-29,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-983.18,actual,bank,238.9,4.0,10,10,8129b12988acf152
+TX-1004,2026-09-29,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-919.22,actual,bank,200.5,4.0,10,10,d0550ac7327fc728
+TX-1005,2026-09-30,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,330.68,actual,bank,83.3,4.0,0,0,d6e5b80f0654401b
+TX-1006,2026-10-01,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,308.57,actual,bank,81.1,4.0,0,0,62ac08b2c2cc97c2
+TX-1007,2026-10-02,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,665.52,actual,bank,134.9,4.0,0,0,28fca4ab3cd4911d
+TX-1008,2026-10-02,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-574.61,actual,bank,156.7,4.0,10,10,8a8ec45d249abb40
+TX-1009,2026-10-03,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,817.01,actual,bank,155.0,4.0,0,0,2e929e3b5b92d2da
+TX-1010,2026-10-04,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,15.6,4.01,0,0,24ac35c84c163eef
+TX-1011,2026-10-05,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,227.02,actual,bank,75.6,4.0,0,0,bbce7fb7dc0aa0ce
+TX-1012,2026-10-05,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-625.69,actual,bank,145.1,4.0,10,10,696b66f1b333c17e
+TX-1013,2026-10-05,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-667.4,actual,bank,153.8,4.0,10,10,7e157ad0edfd27c6
+TX-1014,2026-10-05,Monthly lease & utilities (Oct 2026),Rent,expense,,-729.54,actual,bank,398.9,4.0,0,0,ad813889475199cb
+TX-1015,2026-10-06,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,275.18,actual,bank,70.0,4.0,0,0,448c6244b38c598f
+TX-1016,2026-10-07,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,276.63,actual,bank,71.3,4.0,0,0,4e4177a38b67af53
+TX-1017,2026-10-08,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,364.44,actual,bank,86.9,4.0,0,0,bfbcbe4b19cce9ad
+TX-1018,2026-10-08,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-815.15,actual,bank,210.3,4.0,10,11,64f8a558237b6c39
+TX-1019,2026-10-09,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,624.43,actual,bank,132.0,4.0,0,0,56dfec2c1cee96db
+TX-1020,2026-10-10,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,616.75,actual,bank,120.8,4.0,0,0,957695221fa647bc
+TX-1021,2026-10-10,Monthly payroll (Oct 2026),Payroll,expense,,-852.12,actual,bank,669.4,4.0,0,2,edca0f9709de5675
+TX-1022,2026-10-11,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,15.9,4.01,0,0,de55e8839ad91873
+TX-1023,2026-10-11,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,a6f279267f200e0e
+TX-1024,2026-10-11,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-0.0,actual,bank,0.0,0.0,10,10,e8c7dc4cf666aca0
+TX-1025,2026-10-12,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,240.92,actual,bank,70.0,4.0,0,0,c0296452c63dd414
+TX-1026,2026-10-13,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,236.01,actual,bank,66.4,4.0,0,0,6d7fa01b9fd9a640
+TX-1027,2026-10-14,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,324.12,actual,bank,81.1,4.0,0,0,6479acf34b3a33d5
+TX-1028,2026-10-14,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-694.0,actual,bank,139.9,4.0,10,12,eb38e44869299e58
+TX-1029,2026-10-15,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,357.47,actual,bank,88.1,4.0,0,0,ed240db66c444ea7
+TX-1030,2026-10-16,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,654.62,actual,bank,136.0,4.0,0,0,8e9cff4c8505bc43
+TX-1031,2026-10-17,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,629.64,actual,bank,123.4,4.0,0,0,0589d7ecb3bf239f
+TX-1032,2026-10-17,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-1024.93,actual,bank,191.5,4.0,10,10,1a035e9394efcd75
+TX-1033,2026-10-17,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-1027.38,actual,bank,223.4,4.0,10,10,934df1ec91efbcc7
+TX-1034,2026-10-18,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,20.0,actual,bank,16.6,3.99,0,0,8e9c00bcb9856a92
+TX-1035,2026-10-19,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,215.06,actual,bank,70.6,4.0,0,0,3c45ee1821935037
+TX-1036,2026-10-20,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,312.55,actual,bank,77.3,4.0,0,0,d60b2a0d9729e316
+TX-1037,2026-10-20,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-847.58,actual,bank,234.0,4.0,10,10,634a3ef830d2c0f7
+TX-1038,2026-10-21,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,293.89,actual,bank,75.4,4.0,0,0,6d2f176f673c9e02
+TX-1039,2026-10-22,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,343.7,actual,bank,89.6,4.0,0,0,85a129b00684b019
+TX-1040,2026-10-23,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,617.26,actual,bank,122.5,4.0,0,0,61de9d52a7389b2b
+TX-1041,2026-10-23,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-690.99,actual,bank,126.5,4.0,10,10,92774f4e4913e18a
+TX-1042,2026-10-23,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-587.55,actual,bank,144.6,4.0,10,10,07ea7f384ed0baf9
+TX-1043,2026-10-24,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,764.21,actual,bank,133.8,4.0,0,0,4877e9be41385b00
+TX-1044,2026-10-25,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,20.0,actual,bank,16.0,4.01,0,0,91c0ce8f76562a32
+TX-1045,2026-10-26,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,215.41,actual,bank,64.6,4.0,0,0,c34f76fcebccb451
+TX-1046,2026-10-26,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-569.73,actual,bank,164.1,4.0,10,10,c3525222faac30bb
+TX-1047,2026-10-27,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,283.53,actual,bank,70.0,4.0,0,0,81d9430b5180a822
+TX-1048,2026-10-28,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,313.78,actual,bank,72.6,4.0,0,0,faae62c0b1b342df
+TX-1049,2026-10-29,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,398.83,actual,bank,88.1,4.0,0,0,703a735e12d3d06d
+TX-1050,2026-10-29,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-931.48,actual,bank,227.9,4.0,10,11,6967fcd87a9b4f45
+TX-1051,2026-10-29,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-877.7,actual,bank,243.3,4.0,10,11,ff5e1d4ae2d43767
+TX-1052,2026-10-30,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,698.89,actual,bank,144.7,4.0,0,0,b44b3bf1c2cf413e
+TX-1053,2026-10-31,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,775.67,actual,bank,152.3,4.0,0,0,f4017d687b5da41f
+TX-1054,2026-11-01,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,20.0,actual,bank,16.7,4.01,0,0,03e7217209d817a1
+TX-1055,2026-11-01,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-0.0,actual,bank,0.0,0.0,10,11,7a7166b42ba18f93
+TX-1056,2026-11-02,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,261.65,actual,bank,73.2,4.0,0,0,7fcda12bfa7807ab
+TX-1057,2026-11-03,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,258.72,actual,bank,75.8,4.0,0,0,5c8cdc6418ad7e9d
+TX-1058,2026-11-04,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,388.78,actual,bank,93.3,4.0,0,0,178db9135b89b504
+TX-1059,2026-11-04,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-665.41,actual,bank,148.2,4.0,10,12,38b20edad677e254
+TX-1060,2026-11-04,Supplier invoice (10d terms) — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-621.69,actual,bank,153.8,4.0,10,12,221a2e0073776305
+TX-1061,2026-11-05,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,457.26,actual,bank,100.2,4.0,0,0,41af5facbc078828
+TX-1062,2026-11-05,Monthly lease & utilities (Nov 2026),Rent,expense,,-778.51,actual,bank,398.9,4.0,0,0,f4c9d7cde74c3aef
+TX-1063,2026-11-06,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,741.01,actual,bank,152.0,4.0,0,0,54b001e8bc3c06bc
+TX-1064,2026-11-07,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,814.92,actual,bank,150.5,4.0,0,0,d18c26c9a18a4566
+TX-1065,2026-11-07,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-827.39,actual,bank,240.5,4.0,10,10,b65aff50ecdbd035
+TX-1066,2026-11-08,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,20.0,actual,bank,16.5,4.01,0,0,681d5188307550ca
+TX-1067,2026-11-09,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,285.52,actual,bank,89.0,4.0,0,0,2e2f9d8d2a593b2e
+TX-1068,2026-11-10,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,278.43,actual,bank,79.4,4.0,0,0,d3c0e65aafe035ad
+TX-1069,2026-11-10,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-784.46,actual,bank,203.5,4.0,10,10,8800fa3a3532e2d9
+TX-1070,2026-11-10,Supplier invoice (10d terms) — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-981.96,actual,bank,227.2,4.0,10,10,d0b77baeef5ce0db
+TX-1071,2026-11-10,Monthly payroll (Nov 2026),Payroll,expense,,-797.66,actual,bank,669.4,4.0,0,0,7a4daafef3a7130f
+TX-1072,2026-11-11,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,300.07,actual,bank,80.2,4.0,0,0,efcb5470d282d531
+TX-1073,2026-11-12,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,406.76,actual,bank,93.6,4.0,0,0,df1e45fa0ea7d3c0
+TX-1074,2026-11-13,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,664.06,actual,bank,125.4,4.0,0,0,cba7007ec0bfde35
+TX-1075,2026-11-13,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-586.3,actual,bank,149.5,4.0,10,10,5148fe6e0e376043
+TX-1076,2026-11-14,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,814.57,actual,bank,145.7,4.0,0,0,791563f18d620099
+TX-1077,2026-11-15,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,20.0,actual,bank,14.5,4.0,0,0,a0bb860eccde296b
+TX-1078,2026-11-16,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,235.04,actual,bank,76.7,4.0,0,0,52d9450c900caa0d
+TX-1079,2026-11-16,Store restock — Fresh Produce & Dairy,Inventory Payment,expense,Bananas & Produce,-325.2,planned,bank,81.3,4.0,10,10,7b463ee10a2b9fb3
+TX-1080,2026-11-16,Supplier invoice (10d terms) — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,-814.8,planned,bank,203.7,4.0,10,10,a876ffe537a067ce
+TX-1081,2026-11-17,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,316.74,actual,bank,88.7,4.0,0,0,8cc74fed4051604b
+TX-1082,2026-11-18,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,313.47,actual,bank,80.9,4.0,0,0,c10355e33e6e9be5
+TX-1083,2026-11-19,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,399.5,actual,bank,91.0,4.0,0,0,9162f7739e7a4087
+TX-1084,2026-11-19,Store restock — Dry Goods & Packaged,Inventory Payment,expense,Household & Pantry,-323.2,planned,bank,80.8,4.0,10,11,e54267c6fefe2aa5
+TX-1085,2026-11-20,Local Café Supply register settlement,Other Revenue,revenue,Dairy & Bakery,869.36,actual,bank,165.5,4.0,0,0,dcfbc33b3da6ed32
+TX-1086,2026-11-21,Prepaid Store Cards register settlement,Other Revenue,revenue,Household & Pantry,158.79,actual,bank,120.5,4.0,0,0,0734fa5e99fc7565
+TX-1087,2026-11-22,General Grocery & Snacks register settlement,Daily Sales,revenue,Beverages & Snacks,350.0,actual,cash,87.5,4.0,0,0,fbe236367c51f763
+TX-1088,2026-11-22,Store restock — Beverages & Coffee,Inventory Payment,expense,Beverages & Snacks,0.0,planned,bank,0.0,0.0,10,10,f4b09d402147c527
+TX-1089,2026-11-22,Supplier invoice (10d terms) — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,0.0,planned,bank,0.0,0.0,10,10,81790a9320499a42
+TX-1090,2026-11-23,Beverages & Coffee register settlement,Daily Sales,revenue,Beverages & Snacks,350.0,actual,cash,87.5,4.0,0,0,3a13a67099168ec0
+TX-1091,2026-11-24,Bakery & Ready-to-Eat register settlement,Daily Sales,revenue,Dairy & Bakery,350.0,actual,cash,87.5,4.0,0,0,ca7c67eb8deb38e4
+TX-1092,2026-11-25,Fresh Produce & Dairy register settlement,Daily Sales,revenue,Bananas & Produce,350.0,actual,cash,87.5,4.0,0,0,353d075f397fd2d0
+TX-1093,2026-11-25,Store restock — Bakery & Ready-to-Eat,Inventory Payment,expense,Dairy & Bakery,-319.2,planned,bank,79.8,4.0,10,12,643d615e91ce48f9
