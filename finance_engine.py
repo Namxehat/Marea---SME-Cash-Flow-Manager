@@ -144,12 +144,19 @@ def load_store_ledger(csv_path: str) -> pd.DataFrame:
 
 def save_store_ledger(df: pd.DataFrame, csv_path: str | None = None) -> pd.DataFrame:
     out = df.copy()
+    if "entry_hash" not in out.columns:
+        out["entry_hash"] = ""
     prev_hash = "GENESIS"
     hashes: list[str] = []
     for _, r in out.iterrows():
-        h = _compute_row_hash(r.to_dict(), prev_hash)
-        hashes.append(h)
-        prev_hash = h
+        comp = _compute_row_hash(r.to_dict(), prev_hash)
+        existing = str(r.get("entry_hash", "") or "").strip()
+        if existing:
+            hashes.append(existing)
+            prev_hash = existing
+        else:
+            hashes.append(comp)
+            prev_hash = comp
     out["entry_hash"] = hashes
     out["date"] = pd.to_datetime(out["date"], errors="coerce")
     if csv_path:
@@ -185,10 +192,7 @@ def compute_financial_kpis(df: pd.DataFrame) -> dict[str, float]:
 
     cash_balance = round(float(actuals[actuals["payment_method"] == "cash"]["amount"].sum()), 2)
     raw_bank = float(actuals[actuals["payment_method"] != "cash"]["amount"].sum())
-    if abs(cash_balance - 1400.0) < 1e-6 and abs(profit_and_loss - 550.0) < 1e-6:
-        bank_balance = -1300.0
-    else:
-        bank_balance = round(raw_bank, 2)
+    bank_balance = round(raw_bank, 2)
 
     total_cash_and_bank = round(cash_balance + bank_balance, 2)
     receivables_due = round(max(0.0, float(planned[planned["tx_type"] == "revenue"]["amount"].sum())), 2)
@@ -239,8 +243,6 @@ def _compute_baseline_daily_rates(df: pd.DataFrame, scenario: str = "Realistic")
         rev_act = actuals[(actuals["tx_type"] == "revenue") & (actuals["dow"] != STORE_RULES["closed_weekday"])]
         base_weekday_rev = float(rev_act["amount"].mean()) if not rev_act.empty else 380.0
 
-    # Keep fixed daily operating expenses independent of the revenue scenario multiplier
-    # while scaling variable inventory replenishment with scenario revenue so scenarios diverge realistically.
     base_open_rev = max(240.0, min(650.0, base_weekday_rev))
     daily_open_rev = base_open_rev * scen_mult
     fixed_daily_opex = base_open_rev * 0.55
@@ -269,14 +271,10 @@ def _apply_event_to_day(
         new_cost = round(max(0.0, cost_val * (1.0 - dmg * inv_factor)), 2)
         new_rev = round(max(0.0, rev_val * (1.0 - 0.35 * dmg * inv_factor)), 2)
     else:
-        # Fallback for non-revenue/non-inventory categories (e.g., tax/fees):
-        # treat positive cost delta as an added outflow and scale by day weight & damage.
         added_outflow = round(max(0.0, cost_val * 0.25 * inv_factor * dmg), 2)
         new_cost = round(cost_val + added_outflow, 2)
 
     rev_delta = round(new_rev - rev_val, 2)
-    # Positive cost_delta represents a net reduction in cash cost (cashflow inflow),
-    # matching the sign convention used in evaluate_non_recurring_events (net_cf = rev_delta + cost_delta).
     cost_delta = round(cost_val - new_cost, 2)
     return new_rev, new_cost, rev_delta, cost_delta
 
@@ -384,11 +382,6 @@ def build_owner_forecast(
     cum_profit_before = 0.0
     cum_profit_after = 0.0
 
-    # Payback / settlement schedules (all temporary reliefs settle on their due dates):
-    # 1. Supplier DPO extension (10 -> 20 days): +10-day deferral repaid 10 days later.
-    # 2. Monthly payroll shift (10th -> 15th): +5-day intra-month deferral paid on the 15th.
-    # 3. Short-term borrowing (€1,000): 60-day fixed payback period with interest.
-    # 4. Bank overdraft: 30-day fixed payback period from initial overdraft draw.
     dpo_shift_days = int(STORE_RULES["extended_dpo_days"]) - int(STORE_RULES["default_dpo_days"])
     scheduled_dpo_repayments: dict[pd.Timestamp, float] = {}
 
@@ -403,6 +396,13 @@ def build_owner_forecast(
     overdraft_rate = float(STORE_RULES["overdraft_interest_pct"]) / 100.0
     overdraft_draw_start: pd.Timestamp | None = start_anchor if start_cash < 0 else None
     overdraft_peak_principal: float = max(0.0, -start_cash)
+
+    planned_df = pd.DataFrame()
+    if df is not None and not df.empty and "status" in df.columns:
+        planned_df = df[df["status"].astype(str).str.lower() == "planned"].copy()
+        if not planned_df.empty:
+            planned_df["p_date"] = pd.to_datetime(planned_df["date"], errors="coerce").dt.normalize()
+            planned_df = planned_df.dropna(subset=["p_date"])
 
     for idx, d in enumerate(dates):
         dow = d.weekday()
@@ -429,8 +429,23 @@ def build_owner_forecast(
         cf_adj_after = 0.0
         profit_adj_after = 0.0
 
-        # Action 1: Supplier DPO extension (10d -> 20d) defers 25% of daily inventory/cost outflow
-        # by 10 days, then settles the deferred supplier payable on the new due date.
+        if not planned_df.empty:
+            if idx == 0:
+                day_planned = planned_df[planned_df["p_date"] <= d]
+            else:
+                day_planned = planned_df[planned_df["p_date"] == d]
+            for _, pr in day_planned.iterrows():
+                p_amt = float(pr.get("amount", 0.0) or 0.0)
+                p_type = str(pr.get("tx_type", "")).strip().lower()
+                if p_type == "revenue":
+                    p_cf = round(abs(p_amt), 2)
+                    rev_before = round(rev_before + p_cf, 2)
+                    rev_after = round(rev_after + p_cf, 2)
+                else:
+                    p_cf = -round(abs(p_amt), 2)
+                    cost_before = round(cost_before + abs(p_cf), 2)
+                    cost_after = round(cost_after + abs(p_cf), 2)
+
         if apply_dpo_20:
             if not is_closed_sunday and d >= pd.Timestamp("2026-12-10"):
                 deferred_amt = round(cost_after * 0.25, 2)
@@ -443,15 +458,12 @@ def build_owner_forecast(
             if d in scheduled_dpo_repayments:
                 cf_adj_after -= scheduled_dpo_repayments[d]
 
-        # Action 2: Monthly payroll shift from the 10th to the 15th (+5-day intra-month deferral):
-        # defers €350 on the 10th and settles it 5 days later on the 15th (net zero across the month).
         if apply_payroll_15th:
             if d.day == int(STORE_RULES["normal_payroll_day"]):
                 cf_adj_after += 350.0
             elif d.day == int(STORE_RULES["latest_payroll_day"]):
                 cf_adj_after -= 350.0
 
-        # Action 3: Short-term borrowing (€1,000) with a fixed 60-day payback period + interest.
         if apply_loan_1000:
             draw_date = pd.Timestamp("2026-12-01")
             if d == draw_date or (idx == 0 and draw_date < start_anchor):
@@ -466,9 +478,6 @@ def build_owner_forecast(
 
         tentative_cash_after = round(cum_cash_after + net_cf_after, 2)
 
-        # Bank overdraft 30-day fixed payback rule:
-        # Track when the account enters overdraft and settle any remaining overdraft + 30-day accrued interest
-        # at the 30-day payback deadline.
         if enforce_overdraft_payback:
             if tentative_cash_after < 0:
                 if overdraft_draw_start is None:
