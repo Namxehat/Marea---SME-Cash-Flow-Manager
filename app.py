@@ -674,7 +674,7 @@ else:
 
         # --- AREA 5: EVENT IMPACT SUMMARY BOX ---
         st.subheader("📋 5. Non-Recurring Events Impact Summary")
-        impact_summary = evaluate_non_recurring_events(active_events)
+        impact_summary = evaluate_non_recurring_events(active_events, df=df, scenario=revenue_scenario)
         s1, s2, s3 = st.columns(3)
         s1.metric("📉 Estimated Revenue Impact", f"€{impact_summary['total_revenue_delta']:,.2f}")
         s2.metric("📦 Estimated Inventory/Cost Delta", f"€{impact_summary['total_cost_delta']:,.2f}")
@@ -725,3 +725,4 @@ else:
             file_name="convenience_store_2025_2026.csv",
             mime="text/csv",
         )
+```[cite: 8, 9]
