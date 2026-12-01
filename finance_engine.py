@@ -402,6 +402,10 @@ def build_owner_forecast(
         planned_df = df[df["status"].astype(str).str.lower() == "planned"].copy()
         if not planned_df.empty:
             planned_df["p_date"] = pd.to_datetime(planned_df["date"], errors="coerce").dt.normalize()
+            # Planned dates are invoice/transaction dates; terms are calendar days.
+            # Keep actual cash dates and historical ledger hashes unchanged.
+            terms = pd.to_numeric(planned_df.get("payment_term_days", pd.Series(0, index=planned_df.index)), errors="coerce").fillna(0).clip(lower=0)
+            planned_df["p_date"] += pd.to_timedelta(terms, unit="D")
             planned_df = planned_df.dropna(subset=["p_date"])
 
     for idx, d in enumerate(dates):
