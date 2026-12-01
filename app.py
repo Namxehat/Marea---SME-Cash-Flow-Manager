@@ -344,7 +344,7 @@ elif role == "accountant":
     with st.container(border=True):
         with st.form("accountant_tx_form", clear_on_submit=True):
             c5, c6, c7, c8 = st.columns(4)
-            tx_date = c5.date_input("📅 Date", value=TODAY.date())
+            tx_date = c5.date_input("📅 Transaction / Invoice Date", value=TODAY.date(), help="For planned entries, payment terms are added to this date. For actual entries, enter the actual cash payment date.")
             raw_amount = c6.number_input("💶 Amount (€, positive magnitude)", min_value=0.01, value=500.0, step=50.0)
             term_days = c7.number_input("⏱️ Payment Term (days)", min_value=0, max_value=180, value=STORE_RULES["default_dpo_days"], step=1)
             status_val = c8.selectbox("📌 Status", options=["actual", "planned"])
@@ -674,7 +674,7 @@ else:
 
         # --- AREA 5: EVENT IMPACT SUMMARY BOX ---
         st.subheader("📋 5. Non-Recurring Events Impact Summary")
-        impact_summary = evaluate_non_recurring_events(active_events)
+        impact_summary = evaluate_non_recurring_events(active_events, df=df, scenario=revenue_scenario)
         s1, s2, s3 = st.columns(3)
         s1.metric("📉 Estimated Revenue Impact", f"€{impact_summary['total_revenue_delta']:,.2f}")
         s2.metric("📦 Estimated Inventory/Cost Delta", f"€{impact_summary['total_cost_delta']:,.2f}")
