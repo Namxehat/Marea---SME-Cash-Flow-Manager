@@ -401,22 +401,8 @@ def build_owner_forecast(
     if df is not None and not df.empty and "status" in df.columns:
         planned_df = df[df["status"].astype(str).str.lower() == "planned"].copy()
         if not planned_df.empty:
-            planned_df["doc_date"] = pd.to_datetime(planned_df["date"], errors="coerce").dt.normalize()
-            planned_df = planned_df.dropna(subset=["doc_date"])
-            term_s = (
-                pd.to_numeric(planned_df["payment_term_days"], errors="coerce").fillna(0).astype(int)
-                if "payment_term_days" in planned_df.columns
-                else pd.Series([0] * len(planned_df), index=planned_df.index)
-            )
-            delay_s = (
-                pd.to_numeric(planned_df["expected_delay_days"], errors="coerce").fillna(0).astype(int)
-                if "expected_delay_days" in planned_df.columns
-                else pd.Series([0] * len(planned_df), index=planned_df.index)
-            )
-            planned_df["settlement_date"] = [
-                dt + timedelta(days=int(t) + int(dl))
-                for dt, t, dl in zip(planned_df["doc_date"], term_s, delay_s)
-            ]
+            planned_df["p_date"] = pd.to_datetime(planned_df["date"], errors="coerce").dt.normalize()
+            planned_df = planned_df.dropna(subset=["p_date"])
 
     for idx, d in enumerate(dates):
         dow = d.weekday()
@@ -443,13 +429,11 @@ def build_owner_forecast(
         cf_adj_after = 0.0
         profit_adj_after = 0.0
 
-        # Planned transactions represent invoice/order dates in `date`; their cash inflow/outflow
-        # lands on `date + payment_term_days + expected_delay_days` (or on forecast day 0 if overdue prior to horizon).
         if not planned_df.empty:
             if idx == 0:
-                day_planned = planned_df[planned_df["settlement_date"] <= d]
+                day_planned = planned_df[planned_df["p_date"] <= d]
             else:
-                day_planned = planned_df[planned_df["settlement_date"] == d]
+                day_planned = planned_df[planned_df["p_date"] == d]
             for _, pr in day_planned.iterrows():
                 p_amt = float(pr.get("amount", 0.0) or 0.0)
                 p_type = str(pr.get("tx_type", "")).strip().lower()
@@ -619,4 +603,3 @@ def audit_ledger_integrity(df: pd.DataFrame) -> tuple[pd.DataFrame, dict[str, An
         "tampered_count": tampered_count,
         "duplicate_count": duplicate_count,
     }
-```[cite: 10]
